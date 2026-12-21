@@ -182,6 +182,11 @@ object PluginManager {
         val key = providerId.trim().lowercase()
         if (key.isEmpty()) return null
         providers[key]?.let { return it }
+        LegacyPluginCompatibility.formerCatalogPrimaryId(key)?.let { primaryId ->
+            val primary = providers[primaryId]
+            if (LegacyPluginCompatibility.isFormerCatalogId(primary, key)) return primary
+        }
+        LegacyPluginCompatibility.legacyProvider(key, providers.values)?.let { return it }
         val namedProviders = getRegisteredProviders().filter { it.name.equals(key, true) }
         namedProviders.singleOrNull()?.let { return it }
         // Existing name-only channel references belong to the unique legacy package.
@@ -519,8 +524,15 @@ object PluginManager {
             }
         }
         if (!pkgId.isNullOrBlank()) ids += pkgId
-        loaded?.providers?.forEach { provider -> ids += provider.id }
-        lazyPkg?.providers?.forEach { desc -> ids += desc.id }
+        loaded?.providers?.forEach { provider ->
+            ids += provider.id
+            ids += LegacyPluginCompatibility.extraResumeIds(provider, provider.id)
+        }
+        lazyPkg?.providers?.forEach { desc ->
+            ids += desc.id
+            ids += LegacyPluginCompatibility.extraResumeIds(providers[desc.id.lowercase()], desc.id)
+        }
+        LegacyPluginCompatibility.formerCatalogPrimaryId(trimmed)?.let { ids += it }
         return ids.filter { it.isNotBlank() }.map { it.lowercase() }.toSet() to pkgId?.lowercase()
     }
 

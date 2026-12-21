@@ -109,7 +109,8 @@ class CloudStreamPluginAdapter(
         val seenCategories = hashSetOf<String>()
         val categoryItems = linkedMapOf<CloudLiveCategory, MutableList<SearchResponse>>()
         val samples = linkedMapOf<CloudLiveCategory, CloudLiveCategorySample>()
-        val requests = pageRequests()
+        val livePage = LegacyPluginCompatibility.dedicatedLivePage(this@CloudStreamPluginAdapter)
+        val requests = pageRequests().filter { livePage == null || it.data == livePage }
         for (request in requests) {
             val seenEntries = hashSetOf<String>()
             val requestCategories = linkedSetOf<CloudLiveCategory>()
@@ -130,7 +131,7 @@ class CloudStreamPluginAdapter(
                     val sample = samples.getOrPut(categoryKey) {
                         val configuredMode = overrides[categoryKey.key]
                             ?: liveImportRules.mode(categoryKey).takeIf { it != CloudLiveImportMode.AUTO }
-                        val defaultMode = if (isPureLivePlugin) CloudLiveImportMode.ALL
+                        val defaultMode = if (isPureLivePlugin || livePage != null) CloudLiveImportMode.ALL
                             else CloudLiveImportMode.AUTO
                         CloudLiveCategorySample(configuredMode ?: defaultMode, liveImportRules)
                     }
@@ -142,7 +143,7 @@ class CloudStreamPluginAdapter(
                     if (newItems.isNotEmpty()) added = true
                     if (rejected) continue // Only track page progress while locating an explicit target.
                     val validItems = newItems.filter {
-                        it.name.isNotBlank() && it.url.isNotBlank()
+                        it.name.isNotBlank() && it.url.isNotBlank() && (livePage == null || it.type == TvType.Live)
                     }
                     for (item in validItems) {
                         if (sample.complete) break
@@ -205,7 +206,8 @@ class CloudStreamPluginAdapter(
 
     suspend fun getCatalogRows(includeDedicatedLivePages: Boolean = true): List<CloudMediaRow> = withContext(Dispatchers.IO) {
         if (!hasHomePage) return@withContext emptyList()
-        val requests = pageRequests()
+        val skippedLivePage = if (includeDedicatedLivePages) null else LegacyPluginCompatibility.dedicatedLivePage(this@CloudStreamPluginAdapter)
+        val requests = pageRequests().filter { skippedLivePage == null || it.data != skippedLivePage }
         if (requests.isEmpty()) return@withContext emptyList()
         val failures = java.util.concurrent.CopyOnWriteArrayList<Exception>()
         suspend fun fetch(request: CloudMediaPageRequest): List<CloudMediaRow> = try {
@@ -325,7 +327,7 @@ class CloudStreamPluginAdapter(
     }
 
     suspend fun loadDetails(item: CloudMediaItem): CloudMediaDetails? = withContext(Dispatchers.IO) {
-        if (item.providerId != id) {
+        if (item.providerId != id && !LegacyPluginCompatibility.isFormerCatalogId(this@CloudStreamPluginAdapter, item.providerId)) {
             return@withContext null
         }
         val response = mainApi.load(item.url) ?: return@withContext null

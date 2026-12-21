@@ -5,6 +5,7 @@ import com.example.emirtv.data.repository.ChannelRepository
 import com.example.emirtv.i18n.AppStrings
 import com.example.emirtv.model.*
 import com.example.emirtv.plugin.CloudMediaCatalog
+import com.example.emirtv.plugin.LegacyPluginCompatibility
 import com.example.emirtv.plugin.model.*
 
 data class MediaResumePlayback(
@@ -15,10 +16,11 @@ data class MediaResumePlayback(
 )
 
 fun cloudResumeTarget(item: CloudMediaItem, episode: CloudMediaEpisode? = null): MediaResumeTarget {
+    val resumeItem = LegacyPluginCompatibility.resumeItem(item)
     return MediaResumeTarget(
-        sourceId = item.providerId,
-        sourceName = item.providerName,
-        cloudItem = item,
+        sourceId = resumeItem.providerId,
+        sourceName = resumeItem.providerName,
+        cloudItem = resumeItem,
         season = episode?.season,
         episodeNumber = episode?.number,
         episodeTitle = episode?.title?.trim()?.takeIf { it.isNotEmpty() },

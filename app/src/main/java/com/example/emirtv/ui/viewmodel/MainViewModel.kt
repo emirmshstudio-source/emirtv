@@ -53,6 +53,7 @@ import com.example.emirtv.plugin.PluginSettingsBridge
 import com.example.emirtv.plugin.PluginDataPoller
 import com.example.emirtv.plugin.CloudLiveImportSettings
 import com.example.emirtv.plugin.CloudLiveImportMode
+import com.example.emirtv.plugin.LegacyPluginCompatibility
 import com.example.emirtv.plugin.model.CloudMediaDetails
 import com.example.emirtv.plugin.model.CloudMediaEpisode
 import com.example.emirtv.plugin.model.CloudMediaItem
@@ -2382,7 +2383,7 @@ class MainViewModel(
             }?.url ?: return null
         val provider = PluginManager.peekProvider(targetId) as? CloudStreamCatalogProvider ?: return null
         if (!provider.supportsMediaCatalog) return null
-        return targetId
+        return if (LegacyPluginCompatibility.isFormerCatalogId(provider, targetId)) provider.id else targetId
     }
 
     fun loadCloudMedia(forceRefresh: Boolean = false) {

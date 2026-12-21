@@ -28,6 +28,7 @@ import com.example.emirtv.plugin.CloudStreamChannelIdentity
 import com.example.emirtv.plugin.CloudStreamPluginAdapter
 import com.example.emirtv.plugin.VodStreamProvider
 import com.example.emirtv.plugin.StreamProvider
+import com.example.emirtv.plugin.LegacyPluginCompatibility
 import com.example.emirtv.plugin.model.CloudMediaSearchFailure
 import com.example.emirtv.plugin.model.IptvMediaSearchResult
 import kotlinx.coroutines.CancellationException
@@ -352,7 +353,8 @@ class ChannelRepository(
         val entities = channels.map { channel ->
             ChannelEntity(channel.id, channel.name, channel.category, channel.logoUrl, channel.streamUrl,
                 userAgent = channel.userAgent, referer = channel.referer,
-                isFavorite = channel.id in favorites || CloudStreamChannelIdentity.legacyId(channel.id) in favorites)
+                isFavorite = channel.id in favorites || CloudStreamChannelIdentity.legacyId(channel.id) in favorites ||
+                    LegacyPluginCompatibility.legacyFavoriteId(channel) in favorites)
         }
         suspend fun write() {
             if (expectedProviderVersion != null) {
@@ -361,6 +363,12 @@ class ChannelRepository(
                 }
             }
             channelDao?.replaceChannels(entities)
+            val previous = playlist ?: if (channels.firstOrNull()?.let(LegacyPluginCompatibility::legacyFavoriteId) != null)
+                playlistDao?.getActivePlaylist()?.firstOrNull() else null
+            previous?.let { saved ->
+                val migrated = LegacyPluginCompatibility.playlist(saved)
+                if (migrated != saved) playlistDao?.updatePlaylist(migrated)
+            }
             if (playlist != null) {
                 if (insertPlaylist) playlistDao?.insertPlaylist(playlist.copy(isActive = false))
                 playlistDao?.setActivePlaylist(playlist.id)
@@ -506,7 +514,8 @@ class ChannelRepository(
             val all = playlistDao?.getAllPlaylists()?.firstOrNull() ?: emptyList()
             all.filter {
                 it.type.equals(PlaylistType.PLUGIN.name, ignoreCase = true) &&
-                    it.url.equals(providerId.trim(), ignoreCase = true)
+                    (it.url.equals(providerId.trim(), ignoreCase = true) ||
+                        LegacyPluginCompatibility.samePlaylistProvider(it.url, providerId.trim()))
             }
         } catch (_: Exception) {
             emptyList()

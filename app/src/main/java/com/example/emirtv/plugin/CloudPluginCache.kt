@@ -75,7 +75,7 @@ internal data class CachedProviderDescriptor(
             tvTypes = adapter.supportedTvTypes,
             lang = adapter.apiLang,
             apiClassName = adapter.mainApi.javaClass.name,
-            hasDedicatedLivePage = false,
+            hasDedicatedLivePage = LegacyPluginCompatibility.dedicatedLivePage(adapter) != null,
         )
 
         fun fromJson(json: JSONObject): CachedProviderDescriptor? {
