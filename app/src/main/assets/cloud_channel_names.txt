@@ -1,0 +1,996 @@
+# Turkish channels and channels carried by Turkish TV platforms; no stream URLs.
+# Source: https://iptv-org.github.io/api/channels.json
+# Database: https://github.com/iptv-org/database (Unlicense)
+# Snapshot: 2026-10-07. Names and alt_names; normalized at runtime.
+# Platform sources (channel names only, not programmes):
+# https://www.digiturk.com.tr/yayin-akisi (Ajax/GetTvGuideFromDigiturk)
+# https://www.dsmart.com.tr/kanallar (api/v1/public/tvPackages)
+# https://www.tivibu.com.tr/kanallar
+# https://tvplus.com.tr/destek/sss/tvplus-kanallari
+# Legacy Turkey SPI channel names, retained to recognize older plugin labels:
+# https://spiintl.com/news/spi-filmbox-and-turksat-kablotv-expand-their-digital-and-linear-partnership
+ Fox TV
+24 TV
+360
+363 TV
+365 TV
+FilmBox
+FilmBox Türkiye
+FilmBox Arthouse
+FilmBox Extra
+FightBox
+DocuBox
+Fast&FunBox
+FastnFunBox
+FashionBox
+360 TuneBox
+Gametoon
+24
+A HABER
+A NEWS
+A PARA
+A SPOR
+A2
+AGRO TV
+AKİT TV
+AL JAZEERA ARABIC
+AL JAZEERA ENGLISH
+AL QURAN AL KAREEM
+AL SUNNAH AL NABAWIYAH
+AZOOMEE
+BABYTV
+BBC EARTH
+BBC News
+BENGÜTÜRK
+BEYAZ TV
+Bi Kanal
+BİZİM EV TV
+Bloomberg
+BLOOMBERG HT
+BRT 1
+BRT 2
+CARTOON NETWORK
+CARTOONITO
+CBEEBIES
+CNBC-E
+CNN International
+CNN TÜRK
+COSMO EN
+ÇİFTÇİ TV
+DA VINCI
+DEUTSCHE WELLE ENGLISH
+DISCOVERY CHANNEL
+DISNEY JUNIOR
+DİYANET TV
+DREAM TÜRK
+DUCK TV
+EKOL TV
+EKOTÜRK
+ENGLISH CLUB TV
+EURONEWS
+EUROSPORT 1
+EUROSPORT 2
+FLASH HABER
+FRANCE 24 ARABIC
+FRANCE 24 ENGLISH
+HABER GLOBAL
+HABERTÜRK
+HALK TV
+KADIRGA TV
+KANAL 23
+KANAL 26
+KANAL 33
+KANAL 7
+KANAL D
+KANAL T
+KANAL V
+KIBRIS ADA TV
+KIBRIS GENC TV
+KIBRIS TV
+KONTV
+KRT TV
+LOVE NATURE
+MELTEM TV
+MİNİKA ÇOCUK
+MİNİKA GO
+MOONBUG KIDS TV
+NATIONAL GEOGRAPHIC
+NATIONAL GEOGRAPHIC WILD
+NICKELODEON
+NICKTOONS
+Nick JR
+NOW
+NR1 RAP
+NUMBER1 TURK
+NUMBER1 TV
+ON6
+POWER TURK
+POWER TV
+S SPORT
+S SPORT 2
+SEMERKAND
+SHOW TV
+SİNEMA 1002
+SİNEMA AİLE
+SİNEMA AİLE 2
+SİNEMA AKSİYON 2
+SİNEMA KOMEDİ
+SİNEMA TV
+SİNEMA TV 1001
+SİNEMA TV 2
+SİNEMA TV AKSİYON
+SİNEMA YERLİ
+SİNEMA YERLİ 2
+SKY NEWS ARABIA
+SÖZCÜ TV
+SPACETOON
+SPORTS TV
+STAR TV
+ŞÖMİNE PLUS
+tabii spor
+tabii TV
+TARIH TV
+TARIM TV
+TELE1
+TGRT HABER
+TİVİ6
+TMB TV
+TRT ARABI
+TRT AVAZ
+TRT BELGESEL
+TRT ÇOCUK
+TRT DIYANET COCUK
+TRT GENÇ
+TRT HABER
+TRT KURDİ
+TRT MÜZİK
+TRT SPOR
+TRT SPOR YILDIZ
+TRT TÜRK
+TRT1
+TURKHABER
+TV+
+TV100
+TV2
+TV5
+TV5 MONDE
+TV8,5
+TYT TÜRK
+ULUSAL KANAL
+ÜLKE TV
+VAV TV
+VIASAT EXPLORE
+VIASAT HISTORY
+AHABER
+AL JAZEERA CHANNEL
+AL JAZEERA INTERNATIONAL
+BABY TV
+BBC FIRST
+BBC WORLD NEWS
+beIN
+beIN GURME
+beIN MOVIES PREMIERE
+beIN MOVIES STARS
+beIN MOVIES TURK
+beIN SERIES 1
+beIN SERIES 2
+beIN SPORTS 1
+beIN SPORTS 2
+beIN SPORTS 3
+beIN SPORTS 4
+beIN SPORTS 5
+beIN SPORTS HABER
+beIN SPORTS MAX 1
+beIN SPORTS MAX 2
+BLOOMBERG
+CGTN
+CNN INTERNATIONAL
+CNN TURK
+Da Vinci
+EKOTURK
+FASHION TV
+HABERGLOBAL
+HABERTURK
+LİDER HABER TV
+MCM TOP
+MEZZO
+MİNİKAGO
+NAT.GEO.WILD
+NATIONAL GEO.
+NICK JR
+NICKELODEON HD
+RAI1
+TARİH TV
+TELE 1
+TRT  ARABI
+TRT 3 / TRT SPOR
+TRT EBA HD
+TRT KURDI
+TRT TURK
+TRT WORLD
+TÜRKHABER TV
+tv100
+ULUSAL TV
+YABAN TV
+ FilmScreen International
+a Haber
+a News
+a Spor
+a2
+Azoomee
+Baby TV
+BBC Earth
+BBC First
+BBC World News
+Cartoonito
+Cosmo Sports
+D Anadolu TV
+Da Vinci Learning
+Discovery
+Discovery ID
+Disney Junior
+Diyanet Tv
+Dizi Smart Max
+Dizi Smart Premium
+DocuScreen
+Dream TV
+Egemax TV
+Ekin Türk TV
+Ekol Sports
+Ekol TV
+Es TV
+Euro Star
+Eurosport
+Eurosport 1
+Eurosport 2
+Fashion TV
+FightScreen
+Film Screen
+Gamescreen
+Gözte Tv
+Haber Türk
+HT Spor
+İlke TV
+Kanal Fırat
+Lider Haber Tv
+Love Nature
+Minika GO
+MK TV
+Moonbug
+National Geographic WILD
+NBA TV
+NHK World English
+ONS TV
+RTR Planeta
+Rumeli
+Russia-24
+Saudi Quran TV
+Saudi Sunnah TV
+ShowMax
+Sinema Tv
+Sinema Tv 1001
+Sinema Tv 1002
+Sinema Tv 2
+Sinema Tv Aile
+Sinema Tv Aile 2
+Sinema Tv Aksiyon
+Sinema Tv Aksiyon 2
+Sinema Tv Comedy
+Sinema Tv Comedy 2
+Spacetoon
+Sports Tv
+Star
+Stingray Naturescape
+Szc Tv
+Tek Rumeli Tv
+Telenews
+TGRT EU
+trt 2
+TRT 3 Spor
+TRT EBA TV 
+TRT EBA TV  
+TRT Spor Yıldız
+Turkish Silk
+Türkçe POP
+Tv 100
+Tv 5
+TV 8,5
+TV Net
+TV4
+Ulusal TV
+Van TV
+Yıldız En TV
+24 HD
+360 TV 
+360 TV HD
+90'LAR HD
+A HABER HD
+A PARA HD
+A SPOR HD
+A2 HD
+AKİT TV HD
+AKUSTİK HD
+AL JAZEERA ARABIC 
+AL SUNNAH
+ANEWS HD
+ARABESK HD
+ATV HD
+BBC EARTH HD
+BBC FIRST HD
+BBC WORLD NEWS HD
+BENGÜTÜRK HD
+BEYAZ TV HD
+BLOOMBERG 
+BLOOMBERG HT HD
+BLUES HD
+Cartoonito TV HD
+CNBC
+CNN INTERNATIONAL HD
+CNN TÜRK HD
+CNNTÜRK
+COSMO SPORTS
+ÇALIŞIRKEN HD
+D-MAX
+D-MAX HD
+DA VINCI LEARNING HD
+DEUTSCHE WELLE
+DISCOVERY CHANNEL HD
+DISNEY JUNIOR HD
+DİNİ MUSİKİ HD
+DİYANET TV 
+DİYANET TV HD
+DREAM TÜRK TV HD
+EKOL SPORTS
+EKOLTV
+EKOTÜRK HD
+EPIC DRAMA HD
+EUROSPORT 1 HD
+EUROSPORT 2 HD
+FIGHT NETWORK HD
+FILM SCREEN
+FİLM MÜZİKLERİ HD
+FLASH TV
+FRANCE 24 
+FX HD
+HABER GLOBAL HD
+HABER MOZAİK
+HABERTÜRK HD
+HABİTAT TV HD
+HALK TV HD
+HTSpor
+ID HD
+JAZZ HD
+KANAL 7 HD
+KANAL D HD
+KLASİK MÜZİK HD
+KON TV
+LALEGÜL
+LOUNGE HD
+LOVE NATURE HD
+MOONBUG KIDS HD
+MUTLU HD
+NAT GEO WILD HD
+NATIONAL GEOGRAPHIC CHANNEL HD
+NHK WORLD
+NOW HD
+NTV 
+NTV HD
+NUMBER1 TÜRK HD
+OLDİES HD
+POWER TÜRK TV
+POWER TV HD
+RETRO HD
+RT ARABIC  HD
+SAUDI QURAN HD
+SEMERKAND TV
+SEMERKAND TV HD
+SHOW TV HD
+SİNEMA 1001 HD
+SİNEMA 1002 HD
+SİNEMA 2 HD
+SİNEMA AİLE 2 HD
+SİNEMA AİLE HD
+SİNEMA AKSİYON 2 HD
+SİNEMA AKSİYON HD
+SİNEMA KOMEDİ 2 HD
+SİNEMA KOMEDİ HD
+SİNEMA TV HD
+SİNEMA YERLİ 2 HD
+SİNEMA YERLİ HD
+SPOR MOZAİK
+STAR TV HD
+SZC TV HD
+TANITIM HD
+TARİH TV HD
+TAŞ PLAK HD
+TEVE2
+TEVE2 HD
+TGRT HABER HD
+TH TÜRKHABER TV
+TİVİ 6
+TİVİBU ÇOCUK HD
+TİVİBU SPOR 1 HD
+TİVİBU SPOR 2 HD
+TİVİBU SPOR 3 HD
+TİVİBU SPOR 4 HD
+TİVİBU SPOR HD
+TLC  HD
+TRT 1 HD
+TRT 2 HD
+TRT 3 SPOR HD
+TRT AVAZ HD
+TRT BELGESEL HD
+TRT ÇOCUK HD
+TRT DİYANET ÇOCUK HD
+TRT EBA (HD)
+TRT EL ARABIA 
+TRT EL ARABIA HD
+TRT HABER HD
+TRT KURDİ 
+TRT KURDİ HD
+TRT MÜZİK  
+TRT MÜZİK HD
+TRT SPOR HD
+TRT SPOR YILDIZ HD
+TRT TÜRK 
+TRT TÜRK HD 
+TRT WORLD HD
+TÜRK HALK MÜZİĞİ HD
+TÜRK SANAT MÜZİĞİ HD
+TÜRKÇE POP HD
+TÜRKÇE SLOW HD
+TV 100 HD
+TV4 HD
+TV8 HD
+TV8,5 HD
+TVNET HD
+TYT TURK
+ULUSAL 1
+ÜLKE TV HD
+VAV TV HD
+VIASAT HISTORY HD
+YABANCI POP HD
+YABANCI ROCK HD
+YABANCI SLOW HD
+4 Eylul TV
+4 Eylül TV
+4U TV
+۴یو تی‌وی
+A Haber
+A News
+A Para
+A Spor
+A Turk
+A Türk
+A2TV
+Afroturk TV
+Afyon Turk TV
+Afyon Türk TV
+Agro TV
+Ahi TV
+Akilli TV
+Akit TV
+Aksu TV
+Al Qanat 9
+Al-Rafidain TV
+Al-Zahra TV Turkic
+Alanya Posta TV
+Almahriah TV
+Altas TV
+AMC TV
+Anadolu Agency
+Anadolu Ajansı
+Anadolu Dernek TV
+Anadolu Net TV
+Animal Planet
+Aras TV
+AS TV
+Asian Music Channel TV
+ATV
+ATV +8
+ATV Alanya
+ATV Avrupa
+BAKA TV
+Bartin TV
+Baska TV
+Başka TV
+BBN Turk
+BBN Türk
+BEA TV
+beIN Box Office 1
+beIN Box Office 1 Türkiye
+beIN Box Office 2
+beIN Box Office 2 Türkiye
+beIN Box Office 3
+beIN Box Office 3 Türkiye
+beIN Gurme
+beIN H&E
+beIN IZ
+beIN İZ
+beIN Movies Action
+beIN Movies Action 2
+beIN Movies Family
+beIN Movies Premiere
+beIN Movies Premiere 2
+beIN Movies Stars
+beIN Movies Turk
+beIN Movies Türk
+beIN Series Comedy
+beIN Series Drama
+beIN Series Sci-Fi
+beIN Series Vice
+beIN Sports 1 Turk
+beIN Sports 2 Turk
+beIN Sports 3 Turk
+beIN Sports 4 Turk
+beIN Sports 5 Turk
+beIN Sports Haber
+Benguturk TV
+Bengütürk TV
+Berat TV
+Besiktas Web TV
+Beyaz TV
+Beykent TV
+BFZ Turk
+Bir TV
+Bitlis TV
+Bizimev TV
+Bloomberg HT
+Blu Play 1
+Blu Play 2
+BluTV Play 1
+BluTV Play 2
+Bodrum Belediyesi Web TV
+Boomerang
+Bric ve Satranc TV
+Briç ve Satranç TV
+BRTV
+Bursa TV
+Can TV
+Cartoon Network
+Cay TV
+CBeebies
+Cekmekoy TV
+Cekmeköy TV
+Cem TV
+CGTN Documentary
+Ciftci TV
+Cine 1
+Cine5
+CNBC Türkiye
+CNBC-e
+CNN Turk
+CNN Türk
+Cocuk Smart
+Cosmo EN
+CRI Turk Belgesel
+CRI Türk Belgesel
+Çay TV
+Çiftçi TV
+Çocuk Smart
+Daawah TV
+Deha TV
+Deniz Postası TV
+Deniz Postasi TV
+Dersim62 TV
+DHA
+Digiturk 4K
+Dim TV
+Discovery Channel
+Disney Channel
+Disney Jr.
+Diyanet TV
+Diyar TV
+DiziSmart Max
+DiziSmart Premium
+DMAX
+Dost TV
+Dream Turk
+Dream Türk
+DRT Denizli
+DRT TV
+Edessa TV
+Edirne Televizyonu
+Ege Turk TV
+Ege Türk TV
+Egem TV Usak
+Egem TV Uşak
+Ekin Turk
+Ekin Türk
+Ekoturk
+Ekotürk
+Elmas TV
+Elsharq TV
+EMAX
+Ert Sah TV
+ERTV
+Erzurum Web TV
+ES TV
+ETV
+ETV Kayseri
+ETV Manisa
+Euro 90 Channel
+Euro D
+EuroStar
+Eva TV
+FB TV
+Fenerbahçe TV
+Finans Turk TV
+Flash Haber TV
+Flash TV
+FM TV
+Fortuna TV
+Fox
+Fox Crime
+Fox Life
+FOX Türk
+FX
+FX Türkiye
+Galatasaray TV
+Gaziantep Olay TV
+GEM 24B
+GEM Academy
+GEM Arabia
+GEM AZ
+GEM Bollywood
+GEM Classic
+GEM Comedy
+GEM Crypto
+GEM Drama
+GEM Drama +
+GEM Entertainment
+GEM Film
+GEM Fit
+GEM Food
+GEM Junior
+GEM Kids
+GEM Latino
+GEM Life
+GEM Mifa
+GEM Mifa +
+GEM Modern Economy
+GEM Nature
+GEM Onyx
+GEM Pixel
+GEM Property
+GEM River
+GEM River +
+GEM Rubix
+GEM Rubix +
+GEM Series
+GEM Series +
+GEM Sport
+GEM Travel
+GEM TV
+GEM TV +
+Go2Travel
+Gonca TV
+Gozde TV
+Gözde TV
+Grand Cinema
+GRT
+GS TV
+Guney TV Tarsus
+Guneydogu TV
+GZT
+GZT TV
+Haber Global
+Haber61 TV
+Haberturk TV
+Habertürk TV
+Habitat
+Halab Today TV
+Halk TV
+Helwa TV
+HRT Akdeniz TV
+HT SPOR
+HTSpor TV
+Hunat TV
+IBB TV
+Icel TV
+Ilke TV
+Kablo Info
+Kadirga TV
+Kanal 1
+Kanal 1 HD
+Kanal 12
+Kanal 15
+Kanal 19
+Kanal 23
+Kanal 26
+Kanal 3
+Kanal 32
+Kanal 33
+Kanal 34
+Kanal 38
+Kanal 42
+Kanal 5
+Kanal 56
+Kanal 58
+Kanal 67
+Kanal 68
+Kanal 7
+Kanal 7 Avrupa
+Kanal 74
+Kanal Avrupa
+Kanal B
+Kanal D
+Kanal D Drama
+Kanal Firat
+Kanal Hayat
+Kanal S
+Kanal Turk
+Kanal Urfa
+Kanal V
+Kanal Z
+Kanaltürk
+Karadeniz Türk
+Karadeniz TV
+Kardelen TV
+Kay TV
+Kent Turk
+Kent Türk
+Kocaeli TV
+Kon TV
+Konya Olay TV
+Koy TV
+Koza TV
+Köy TV
+Kral Pop TV
+Kral TV
+KRT
+Kudus TV
+Kudüs TV
+Lalegul TV
+Lâlegül TV
+Lider Haber
+Lider TV
+Life TV
+Line TV
+Luys TV
+Malatya Vuslat TV
+Manisa TV
+Mar TV
+MaviKaradeniz TV
+Med Muzik
+Med Muzîk
+Medya Haber
+MedyaEvim HD
+MedyaEvim TV
+Mekameleen TV
+Meltem TV
+Mercan TV
+Meteoroloji TV
+Milyon TV
+Minika Cocuk
+Minika Çocuk
+Minika Go
+Misk FM
+MovieSmart Classic
+MovieSmart Premium
+MovieSmart Premium 2
+MovieSmart Turk
+MovieSmart Türk
+MPL TV
+MTurk TV
+MTürk TV
+Muğlatürk
+Nat Geo People
+National Geographic
+National Geographic Wild
+Natural TV
+Nick Jr.
+Nickelodeon
+Nicktoons
+Nora TV
+NOW TV
+NTR TV
+NTV
+NTV Spor
+Number 1 Ask
+Number 1 Damar
+Number 1 Dance
+Number 1 Turk
+Number 1 Türk
+Number 1 TV
+Nur TV
+OlayTurk TV
+OlayTürk TV
+On 6
+On Medya TV
+On4 TV
+Oncu TV
+Öncü TV
+Pamukkale TV
+Playhouse Disney
+Power Dance
+Power Love
+Power Plus
+Power TV
+PowerTurk Akustik
+PowerTurk En Iyiler
+PowerTurk Slow
+PowerTurk Taptaze
+PowerTurk TV
+PowerTürk Akustik
+PowerTürk En İyiler
+PowerTürk Slow
+PowerTürk Taptaze
+PowerTürk TV
+Qaf TV
+Rehber TV
+Rumeli TV
+S Sport
+S Sport 2
+Salam TV
+Sariyer TV
+Semerkand TV
+Sercem TV
+Show Max
+Show Turk
+Show TV
+Sinema 1001
+Sinema 1002
+Sinema 2
+Sinema Aile
+Sinema Aile 2
+Sinema Aksiyon
+Sinema Aksiyon 2
+Sinema Komedi
+Sinema Komedi 2
+Sinema TV
+Sinema Yerli
+Sinema Yerli 2
+Sinop Yildiz TV
+Sozcu TV
+Sözcü TV
+Space Toon TV
+Spacetoon Turkey
+Spacetoon Türkiye
+Spor Smart
+Spor Smart 2
+Sports TV
+Star Avrupa Radyo ve Televizyon
+Star TV
+STOON
+Sun RTV
+SZC TV
+Tabii Spor 6
+Tarih TV
+Tarim TV
+Tatlises TV
+TAY TV
+TBMM TV
+Tek Rumeli TV
+Tele 1
+Tempo TV
+Teve2
+TGRT
+TGRT Belgesel
+TGRT Europe
+TGRT Haber
+TH Türk Haber
+Thaqalayn TV
+Tivi 6
+Tivibu Spor
+Tivibu Spor 2
+Tivibu Spor 3
+Tivibu Spor 4
+TJK TV
+TJK TV 2
+TLC
+TMB
+Ton TV
+Toprak TV
+TR 35
+Trabzon Buyuksehir Belediyesi TV
+Trabzon Büyükşehir Belediyesi TV
+Trakya Turk
+TRT 1
+TRT 2
+TRT 3
+TRT 4K
+TRT Arabi
+TRT Avaz
+TRT Belgesel
+TRT Cocuk
+TRT Cocuk +8
+TRT Çocuk
+TRT Çocuk +8
+TRT Diyanet Cocuk
+TRT Diyanet Çocuk
+TRT EBA
+TRT EBA Ilkokul
+TRT EBA Lise
+TRT EBA TV Ortaokul
+# EBA names verified against TRT/MEB; short labels observed in the real provider.
+# https://www.trthaber.com/haber/egitim/eba-tv-online-canli-yayina-nasil-erisilir-eba-tv-canli-yayin-linkleri-511209.html
+EBA İlkokul
+EBA Ortaokul
+EBA Lise
+EBA TV İlkokul
+EBA TV Ortaokul
+EBA TV Lise
+TRT EBA Ortaokul
+TRT EBA TV İlkokul
+TRT EBA TV Lise
+TRT Genc
+TRT Genç
+TRT Haber
+TRT Kurdi
+TRT Kurdî
+TRT Muzik
+TRT Müzik
+TRT Okul
+TRT Spor
+TRT Spor Yildiz
+TRT Turk
+TRT Turk +8
+TRT Türk
+TRT Türk +8
+TRT World
+TurkHaber TV
+Turksat Saat
+Turksat Tanitim
+TürkHaber TV
+Türkiye Gazete Radyo Televizyon
+TV 1
+TV 100
+TV 264
+TV 35
+TV 38
+TV 4
+TV 41
+TV 42
+TV 5
+TV 52
+TV 8.5
+TV Den
+TV Kayseri
+tv2
+TV8
+TV8 International
+TV8int
+TVA
+TvEM
+TVNET
+TVO
+TYT
+TYT Turk
+TYT Türk
+UcanKus TV
+UçanKus TV
+Ulke TV
+Ulusal Kanal
+Universal TV
+Universite TV
+Urfa Natik TV
+Uskudar Universitesi Televizyonu 1
+UU TV 1
+UU TV 2
+Uzay Haber
+Ülke TV
+Üniversite TV
+Üsküdar Üniversitesi Televizyonu 1
+ÜÜ TV 1
+ÜÜ TV 2
+ÜÜTV 1
+V TV
+Van 65 TV
+Vatan TV
+Vav TV
+Viasat Explore
+Viasat History
+Vizyon 58 TV
+Vuslat TV
+Woman TV
+World Turk TV
+World Türk TV
+Yaban TV
+Yildiz TV En
+Zarok TV
+الشرق
+حلوة
+قناة المهرية الفضائية
+قناة حلب اليوم
+قناة مكملين

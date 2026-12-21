@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Açılış Ekranı -->
+    <string name="splash_preparing_streams">Yayınlar hazırlanıyor…</string>
+
+    <!-- Liste Eşitleme Kartı -->
+    <string name="sync_hud_cancel">İptal</string>
+
+    <!-- Uygulama Güncelleme Arayüzü -->
+    <string name="update_ui_check_hint">Yeni uygulama sürümlerini internetten kontrol edebilirsiniz.</string>
+    <string name="update_ui_check_action">Güncellemeyi kontrol et</string>
+    <string name="update_ui_new_version">Yeni sürüm: %1$s</string>
+    <string name="update_ui_new_version_with_size">Yeni sürüm: %1$s • %2$s</string>
+    <string name="update_ui_install">Kur</string>
+    <string name="update_ui_discard_package">Paketi sil</string>
+    <string name="update_ui_cancel_download">İndirmeyi iptal et</string>
+    <string name="update_ui_download">İndir</string>
+    <string name="update_ui_dialog_title">%1$s %2$s</string>
+    <string name="update_ui_dialog_title_available">%1$s %2$s hazır</string>
+    <string name="update_ui_package_size">Paket boyutu: %1$s</string>
+    <string name="update_ui_cancel">İptal et</string>
+    <string name="update_ui_download_update">Güncellemeyi indir</string>
+    <string name="update_ui_hide">Gizle</string>
+    <string name="update_ui_later">Daha sonra</string>
+
+    <!-- İlk Kurulum Karşılama Penceresi -->
+    <string name="onboarding_welcome_title">%1$s\'ye Hoş Geldiniz</string>
+    <string name="onboarding_welcome_title_alt">%1$s\'a Hoş Geldiniz</string>
+    <string name="onboarding_welcome_subtitle">Canlı TV, film ve dizileri yüksek kalitede, kesintisiz izleyin.</string>
+    <string name="onboarding_default_title">Hazır Ücretsiz Kanallarla Hemen Başla</string>
+    <string name="onboarding_default_subtitle">Hesabınız yoksa tek tıkla ulusal kanalları yükleyin ve anında izleyin</string>
+    <string name="onboarding_default_badge">HIZLI BAŞLANGIÇ</string>
+    <string name="onboarding_xtream_title">Xtream Codes ile Giriş Yap</string>
+    <string name="onboarding_xtream_subtitle">IPTV sağlayıcınızın sunucu adresi, kullanıcı adı ve şifresiyle bağlanın</string>
+    <string name="onboarding_xtream_badge">XTREAM CODES</string>
+    <string name="onboarding_m3u_title">M3U Çalma Listesi Linki</string>
+    <string name="onboarding_m3u_subtitle">Sağlayıcınızın verdiği M3U veya M3U8 URL adresini yapıştırın</string>
+    <string name="onboarding_m3u_badge">M3U / M3U8</string>
+    <string name="onboarding_qr_title">Telefondan QR ile Gönder</string>
+    <string name="onboarding_qr_subtitle">Aynı Wi-Fi üzerinden telefon kamerasıyla TV\'ye anında liste aktarın</string>
+    <string name="onboarding_qr_badge">QR / TELEFON</string>
+    <string name="onboarding_plugins_title">Depo &amp; Eklentiler</string>
+    <string name="onboarding_plugins_subtitle">Film ve dizi arşivleri için eklenti mağazasına ve depo ayarlarına bağlanın</string>
+    <string name="onboarding_plugins_badge">.CS3 EKLENTİ</string>
+
+    <!-- Yeni Kaynak Ekleme Sihirbazı -->
+    <string name="wizard_tab_plugins">Eklentiler</string>
+    <string name="wizard_tab_m3u">M3U</string>
+    <string name="wizard_tab_xtream">Xtream</string>
+    <string name="wizard_title">Yeni Kaynak Ekle</string>
+    <string name="wizard_subtitle">Site eklentisi, M3U veya Xtream Codes hesabı ekleyin</string>
+    <string name="wizard_close">Kapat</string>
+    <string name="wizard_m3u_default_name">IPTV Listem</string>
+    <string name="wizard_m3u_name_label">Liste Adı (İsteğe bağlı)</string>
+    <string name="wizard_name_placeholder_auto">Boş bırakırsanız otomatik ad verilir</string>
+    <string name="wizard_m3u_url_label">M3U Bağlantı Adresi (URL)</string>
+    <string name="wizard_m3u_submit">M3U Listesini Ekle</string>
+    <string name="wizard_xtream_default_name">Xtream IPTV</string>
+    <string name="wizard_xtream_name_label">Sağlayıcı Adı (İsteğe bağlı)</string>
+    <string name="wizard_xtream_server_label">Sunucu Adresi</string>
+    <string name="wizard_xtream_username_label">Kullanıcı Adı</string>
+    <string name="wizard_xtream_username_placeholder">Kullanıcı adınızı girin</string>
+    <string name="wizard_xtream_password_label">Şifre</string>
+    <string name="wizard_xtream_password_placeholder">Şifrenizi girin</string>
+    <string name="wizard_xtream_submit">Xtream Hesabını Doğrula &amp; Ekle</string>
+
+    <!-- Eklenti & Depo Sekmesi -->
+    <string name="ext_repo_default_name">Depo</string>
+    <string name="ext_connection_error">bağlantı hatası</string>
+    <string name="ext_repo_load_failed">%1$s yüklenemedi: %2$s</string>
+    <string name="ext_status_active">Aktif</string>
+    <string name="ext_action_movies_series">Film &amp; Dizi</string>
+    <string name="ext_action_activate">Aktif Et</string>
+    <string name="ext_action_add">+ Ekle</string>
+    <string name="ext_desc_live_and_vod">%1$s canlı TV, film ve dizi yayın çözücüsü.</string>
+    <string name="ext_desc_vod_only">%1$s film ve dizi içerikleri.</string>
+    <string name="ext_desc_live_only">%1$s canlı TV ve spor yayın çözücüsü.</string>
+    <string name="ext_badge_live_vod">Canlı / VOD</string>
+    <string name="ext_badge_live">Canlı</string>
+    <string name="ext_badge_vod">VOD</string>
+    <string name="ext_badge_built_in">Dahili</string>
+    <string name="ext_settings_open_failed">Ayarlar açılamadı: %1$s</string>
+    <string name="ext_desc_disabled_by_repo">Depo tarafından kapatılmış eklenti</string>
+    <string name="ext_desc_stream_resolver">Yayın bağlantısı çözücüsü</string>
+    <string name="ext_badge_disabled">Kapalı</string>
+    <string name="ext_badge_resolver">Çözücü</string>
+    <string name="ext_status_installed">Yüklü</string>
+    <string name="ext_auto_update_save_failed">Otomatik güncelleme ayarı kaydedilemedi</string>
+    <string name="ext_repos_section_title">Eklenti Depoları</string>
+    <plurals name="ext_repo_count">
+        <item quantity="one">%1$d Depo</item>
+        <item quantity="other">%1$d Depo</item>
+    </plurals>
+    <string name="ext_repo_loading_plugins">%1$s eklentileri yükleniyor…</string>
+    <string name="ext_repo_selected_feedback">%1$s seçildi</string>
+    <string name="ext_repo_deleted_feedback">%1$s silindi</string>
+    <string name="ext_add_repo_title">Yeni Depo Ekle</string>
+    <string name="ext_repo_url_label">Repo Adresi veya !kod</string>
+    <string name="ext_scanning_repo">Depo Taranıyor…</string>
+    <string name="ext_save_and_open_repo">Depoyu Kaydet &amp; Aç</string>
+    <string name="ext_enter_repo_url_period">Önce repo adresini yazın.</string>
+    <string name="ext_enter_repo_url">Önce repo adresini yazın</string>
+    <string name="ext_repo_scanning_saving">Depo taranıyor ve kaydediliyor…</string>
+    <string name="ext_repo_fetching">Depo bilgileri çekiliyor…</string>
+    <string name="ext_repo_saved_with_count">%1$s kaydedildi! (%2$d eklenti)</string>
+    <string name="ext_repo_saved_feedback">%1$s kaydedildi</string>
+    <string name="ext_repo_saved_empty">%1$s eklendi ama eklenti listesi boş.</string>
+    <string name="ext_list_empty">Liste boş</string>
+    <string name="ext_error_prefix">Hata: %1$s</string>
+    <string name="ext_repo_open_failed">Repo açılamadı</string>
+    <string name="ext_repo_open_failed_detail">Repo açılamadı: %1$s</string>
+    <string name="ext_remote_plugins_header">%1$s Eklentileri</string>
+    <string name="ext_remote_plugins_header_default">Depodaki Eklentiler</string>
+    <string name="ext_version_label">Sürüm: %1$s</string>
+    <string name="ext_action_update">Güncelle</string>
+    <string name="ext_action_download">İndir</string>
+    <string name="ext_plugin_downloading">%1$s indiriliyor…</string>
+    <string name="ext_download_url_missing">İndirme adresi eksik</string>
+    <string name="ext_plugin_install_failed">%1$s kurulamadı: %2$s</string>
+    <string name="ext_plugin_installed_detail">%1$s kuruldu. Film/dizi içerikleri Film &amp; Dizi bölümünde, canlı yayın sağlayıcıları eklenti listesinde kullanılabilir.</string>
+    <string name="ext_plugin_installed_feedback">%1$s kuruldu</string>
+    <string name="ext_auto_update_status">Otomatik eklenti güncellemesi: %1$s</string>
+    <string name="ext_state_on">Açık</string>
+    <string name="ext_state_off">Kapalı</string>
+    <string name="ext_action_settings">Ayarlar</string>
+    <string name="ext_uninstall_cd">Eklentiyi kaldır</string>
+    <string name="ext_repo_selected_badge">Seçili</string>
+    <string name="ext_repo_badge">Repo</string>
+    <string name="ext_delete_repo_cd">Depoyu sil</string>
+    <string name="ext_repo_open_action">Aç</string>
+
+    <!-- Hızlı Menü & Kaynak Seçici -->
+    <string name="quick_nav_title">Hızlı Menü</string>
+    <string name="quick_nav_edge_cue_cd">Sol hızlı menü göstergesi</string>
+    <string name="quick_nav_live_tv">Canlı TV</string>
+    <string name="quick_nav_movies_series">Film &amp; Dizi</string>
+    <string name="quick_nav_settings">Ayarlar</string>
+    <string name="quick_nav_group_appearance">GÖRÜNÜM</string>
+    <string name="quick_nav_style_compact">Sade</string>
+    <string name="quick_nav_style_detailed">Detaylı</string>
+    <string name="quick_nav_select_live_list">Canlı Liste Seç</string>
+    <string name="quick_nav_select_media_source">Film Kaynağı Seç</string>
+    <string name="quick_nav_live_lists_header">Canlı Yayın Listeleri</string>
+    <string name="quick_nav_media_providers_header">Film &amp; Dizi Sağlayıcıları</string>
+    <string name="quick_nav_refresh">Yenile</string>
+    <string name="quick_nav_badge_live_plugin">CANLI EKLENTİ</string>
+    <string name="quick_nav_badge_plugin">EKLENTİ</string>
+
+    <!-- Bilgi Çubuğu & Kontroller -->
+    <string name="osd_live_badge">CANLI</string>
+    <string name="osd_back">Geri</string>
+    <string name="osd_close">Kapat</string>
+    <string name="osd_seek_bar_cd">Zaman çubuğu</string>
+    <string name="osd_menu">Menü</string>
+    <string name="osd_list">Liste</string>
+    <string name="osd_media">Medya</string>
+    <string name="osd_sources">Kaynak</string>
+    <string name="osd_sources_count">Kaynak (%1$d)</string>
+    <string name="osd_quality">Kalite</string>
+    <string name="osd_subtitles">Altyazı</string>
+    <string name="osd_audio">Ses</string>
+    <string name="osd_episodes">Bölümler</string>
+    <string name="osd_pause">Duraklat</string>
+    <string name="osd_play">Oynat</string>
+    <string name="osd_badge_series">DİZİ</string>
+    <string name="osd_badge_movie">FİLM</string>
+    <string name="osd_unknown_content">Bilinmeyen İçerik</string>
+    <string name="osd_next_program">Sonraki: %1$s</string>
+    <string name="osd_category_general">Genel</string>
+    <string name="osd_tools">Araçlar</string>
+    <string name="osd_hide_tools">Araçları gizle</string>
+    <string name="osd_live_broadcast">Canlı Yayın</string>
+    <string name="osd_minutes_remaining_bullet">• %1$d dk kaldı</string>
+    <string name="osd_seek_rewind_delta">-%1$d sn</string>
+    <string name="osd_seek_rewind_10s">10 sn geri</string>
+    <string name="osd_seek_forward_delta">+%1$d sn</string>
+    <string name="osd_seek_forward_10s">10 sn ileri</string>
+    <string name="osd_next_episode">Sonraki bölüm</string>
+    <string name="osd_next_episode_badge">SONRAKİ BÖLÜM</string>
+    <string name="osd_play_now">Şimdi Oynat</string>
+    <string name="osd_play_now_countdown">Şimdi Oynat (%1$ds)</string>
+    <string name="osd_connecting">Bağlanıyor…</string>
+    <string name="osd_loading">Yükleniyor…</string>
+    <string name="osd_playing_video">Video Oynatılıyor</string>
+    <string name="osd_kind_movie">Film</string>
+    <string name="osd_kind_series">Dizi</string>
+    <string name="osd_kind_video">Video</string>
+    <string name="osd_remaining_hours_minutes">%1$d sa %2$d dk</string>
+    <string name="osd_remaining_minutes">%1$d dk</string>
+    <string name="osd_time_left">%1$s kaldı</string>
+
+    <!-- Medya Ayrıntı Ekranları -->
+    <string name="details_back">Geri</string>
+    <string name="details_play">Oynat</string>
+    <string name="details_duration_minutes">%1$d dk</string>
+    <plurals name="details_season_count">
+        <item quantity="one">%1$d Sezon</item>
+        <item quantity="other">%1$d Sezon</item>
+    </plurals>
+    <plurals name="details_episode_count">
+        <item quantity="one">%1$d Bölüm</item>
+        <item quantity="other">%1$d Bölüm</item>
+    </plurals>
+    <string name="details_kind_series">Dizi</string>
+    <string name="details_kind_live_tv">Canlı TV</string>
+    <string name="details_kind_movie">Film</string>
+    <string name="details_season_numbered">Sezon %1$d</string>
+    <string name="details_episode_numbered">Bölüm %1$d</string>
+    <string name="details_now_playing_badge">OYNATILIYOR</string>
+    <string name="details_section_cast">OYUNCULAR</string>
+    <string name="details_section_seasons">SEZONLAR</string>
+    <string name="details_section_similar">BENZER İÇERİKLER</string>
+    <string name="details_resume_episode_at">S%1$d · B%2$d Devam Et (%3$s)</string>
+    <string name="details_start_episode">S%1$d · B%2$d Bölüme Başla</string>
+    <string name="details_start_stream">Yayını Başlat</string>
+    <string name="details_resume_at">Devam Et (%1$s)</string>
+    <string name="details_play_movie">Filmi Oynat</string>
+    <string name="details_season_episodes_title">Sezon %1$d Bölümleri</string>
+    <string name="details_loading_episodes">Bölümler yükleniyor…</string>
+    <string name="details_no_episodes_in_season">Bu sezon için bölüm bulunamadı.</string>
+    <string name="details_loading_details">Ayrıntılar yükleniyor…</string>
+
+    <!-- Oynatıcı Ayarları, Kaynaklar, Katmanlar & Parçalar -->
+    <string name="player_tab_quality">Kalite</string>
+    <string name="player_tab_audio">Ses</string>
+    <string name="player_tab_subtitle">Altyazı</string>
+    <string name="player_tab_speed">Hız</string>
+    <string name="player_tab_sources">Kaynak</string>
+    <string name="player_quality_auto">Otomatik</string>
+    <string name="player_quality_waiting">Yayın kalite bilgisi bekleniyor</string>
+    <string name="player_audio_sync_title">Ses Senkronizasyonu (Gecikme)</string>
+    <string name="player_sync_zero">0 ms (Eşzamanlı)</string>
+    <string name="player_sync_reset">Sıfırla</string>
+    <string name="player_subtitle_track_title">Altyazı Parçası</string>
+    <string name="player_subtitle_size_title">Altyazı Boyutu</string>
+    <string name="player_subtitle_color_title">Altyazı Rengi</string>
+    <string name="player_subtitle_bg_title">Arka Plan Stili</string>
+    <string name="player_subtitle_sync_title">Altyazı Senkronizasyonu</string>
+
+    <string name="player_source_status_testing">Kaynaklar denetleniyor…</string>
+    <string name="player_source_status_scanning">Kaynaklar aranıyor.</string>
+    <string name="player_source_status_scanning_ellipsis">Kaynaklar aranıyor…</string>
+    <string name="player_source_status_finding_tr">Diğer eklentilerde TR kaynak aranıyor…</string>
+    <string name="player_source_status_finding_tr_short">Diğer eklentilerde TR aranıyor…</string>
+    <string name="player_source_status_deep_scan_live">Tüm canlı TV eklentilerinde aranıyor…</string>
+    <string name="player_source_status_select_to_continue">Devam etmek için kaynak seçin.</string>
+    <string name="player_source_hint_scan_test_pauses">Tarama ve denetim sırasında oynatma durur.</string>
+    <string name="player_source_hint_scan_pauses">Tararken oynatma durur.</string>
+    <string name="player_source_hint_deep_scan_live">Derin tara tüm canlı TV eklentilerini tarar.</string>
+    <string name="player_source_hint_find_tr">Diğer eklentilerde TR kaynak arayabilirsiniz.</string>
+    <string name="player_source_action_scan_all">Tümünü tara</string>
+    <string name="player_source_action_test">Denetle</string>
+    <string name="player_source_action_find_tr">TR Bul</string>
+    <string name="player_source_action_find_tr_full">TR Kaynak Bul</string>
+    <string name="player_source_action_deep_scan">Derin Tara</string>
+    <string name="player_source_action_deep_scan_full">Derin Tara (Diğer Eklentiler)</string>
+    <string name="player_source_action_stop">Durdur</string>
+    <string name="player_source_section_tr_dub">TR Dublaj (%1$d)</string>
+    <string name="player_source_section_tr_sub_and_other">TR Altyazı ve Diğerleri (%1$d)</string>
+    <string name="player_source_testing">Denetleniyor…</string>
+    <string name="player_source_sub_ready">%1$s altyazı hazır</string>
+    <string name="player_source_sub_available">%1$s altyazı</string>
+    <string name="player_source_audio_langs">%1$s ses</string>
+    <string name="player_source_working">Çalışıyor</string>
+    <string name="player_source_startup_sec">%1$.1f sn</string>
+    <string name="player_source_failed">Uyarı: Kaynak açılamadı</string>
+    <string name="player_source_timed_out">Denetim süresi doldu</string>
+    <string name="player_source_unsupported">Denetim desteklenmiyor</string>
+    <string name="player_source_warning">Uyarı: %1$s</string>
+
+    <string name="player_gesture_brightness">Parlaklık %%%1$d</string>
+    <string name="player_gesture_muted">Sessiz</string>
+    <string name="player_gesture_volume">Ses %%%1$d</string>
+
+    <string name="player_loading">Yükleniyor…</string>
+    <string name="player_channel_list_read_error">Kanal listesi okunamadı.</string>
+    <string name="player_channel_read_error">Kanal okunamadı.</string>
+
+    <string name="player_aspect_ratio_hud">En-Boy Oranı: %1$s</string>
+    <string name="player_resolving_named">%1$s bağlantısı çözümleniyor…</string>
+    <string name="player_resolving_generic">Bağlantı çözümleniyor…</string>
+    <string name="player_loading_named">%1$s yükleniyor…</string>
+    <string name="player_error_action_sources">Kaynaklar</string>
+    <string name="player_error_action_guide">Rehber</string>
+    <string name="player_error_action_retry">Tekrar Dene</string>
+
+    <string name="player_error_stream_ended">Yayın akışı kesildi</string>
+    <string name="player_error_source_unresolvable">Kaynak bağlantısı çözülemedi</string>
+    <string name="player_error_source_prepare">Kaynak hazırlama hatası: %1$s</string>
+    <string name="player_status_refreshing_connection">Bağlantı yenileniyor…</string>
+    <string name="player_status_reconnecting">Yeniden bağlanılıyor…</string>
+    <string name="player_error_source_not_responding">Yayın kaynağı yanıt vermiyor</string>
+    <string name="player_error_source_link_unavailable">Kaynak bağlantısı alınamadı</string>
+    <string name="player_error_http_code">Oynatılamadı (HTTP %1$d)</string>
+    <string name="player_error_http_generic">Oynatılamadı (HTTP 404/403)</string>
+    <string name="player_error_network">İnternet bağlantı hatası</string>
+    <string name="player_error_format_unrecognized">Format çözümlenemedi</string>
+    <string name="player_error_source_disconnected">Yayın kaynağı kesildi</string>
+    <string name="player_error_playback_failed">Oynatılamadı</string>
+
+    <string name="player_lang_tr">Türkçe</string>
+    <string name="player_lang_en">İngilizce</string>
+    <string name="player_lang_de">Almanca</string>
+    <string name="player_lang_fr">Fransızca</string>
+    <string name="player_lang_es">İspanyolca</string>
+    <string name="player_lang_ja">Japonca</string>
+    <string name="player_lang_ko">Korece</string>
+    <string name="player_lang_ru">Rusça</string>
+    <string name="player_lang_ar">Arapça</string>
+    <string name="player_audio_track_numbered">Ses %1$d</string>
+    <string name="player_subtitle_forced_lang">%1$s (Zorunlu)</string>
+    <string name="player_subtitle_forced">Zorunlu Altyazı</string>
+    <string name="player_subtitle_other">Diğer Altyazı</string>
+    <string name="player_subtitle_other_numbered">Diğer Altyazı %1$d</string>
+</resources>

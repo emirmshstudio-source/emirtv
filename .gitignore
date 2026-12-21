@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.sqlite
+.kotlin/
+/public-release-signing.properties
+/release-output/
+*.jks
+*.keystore

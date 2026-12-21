@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ortak İşlemler, Durumlar ve Etiketler -->
+    <string name="settings_action_back">Geri</string>
+    <string name="settings_action_cancel">İptal</string>
+    <string name="settings_action_cancel_dialog">Vazgeç</string>
+    <string name="settings_action_save">Kaydet</string>
+    <string name="settings_action_continue">Devam</string>
+    <string name="settings_action_select">Seç</string>
+    <string name="settings_action_refresh">Yenile</string>
+    <string name="settings_action_edit">Düzenle</string>
+    <string name="settings_action_delete">Sil</string>
+    <string name="settings_action_remove">Kaldır</string>
+    <string name="settings_action_update">Güncelle</string>
+    <string name="settings_action_activate">Aktif Et</string>
+    <string name="settings_action_settings">Ayarlar</string>
+    <string name="settings_action_install">Yükle</string>
+    <string name="settings_action_install_short">Kur</string>
+    <string name="settings_action_paste">Yapıştır</string>
+    <string name="settings_action_stop">Durdur</string>
+    <string name="settings_action_clear">Temizle</string>
+    <string name="settings_action_reset">Sıfırla</string>
+    <string name="settings_action_apply">Uygula</string>
+    <string name="settings_status_active">Aktif</string>
+    <string name="settings_status_inactive">Pasif</string>
+    <string name="settings_state_on">Açık</string>
+    <string name="settings_state_off">Kapalı</string>
+    <string name="settings_state_selected">Seçili</string>
+    <string name="settings_filter_all">Tümü</string>
+    <string name="settings_search_placeholder">Ara…</string>
+    <string name="settings_source_type_plugin">Eklenti</string>
+    <string name="settings_source_actions_cd">%1$s işlemleri</string>
+    <string name="settings_label_with_count">%1$s (%2$d)</string>
+    <string name="settings_hint_ok_options">OK · Seçenekler</string>
+    <string name="settings_hint_ok_activate">OK · Aktif Et</string>
+    <string name="settings_error_open_settings">Ayarlar açılamadı: %1$s</string>
+
+    <!-- Ayar Bölümleri -->
+    <string name="settings_section_iptv_title">Canlı TV</string>
+    <string name="settings_section_iptv_subtitle">Çalma listeleri, M3U/Xtream ve canlı eklentiler</string>
+    <string name="settings_section_plugins_title">Eklentiler</string>
+    <string name="settings_section_plugins_subtitle">Eklenti depoları ve .cs3 paketleri</string>
+    <string name="settings_section_player_title">Oynatıcı</string>
+    <string name="settings_section_player_subtitle">Görünüm, bilgi çubuğu ve tercihler</string>
+    <string name="settings_section_app_title">Uygulama</string>
+    <string name="settings_section_app_subtitle">%1$s sürümü ve APK güncellemeleri</string>
+
+    <!-- Ekran Yönü -->
+    <string name="settings_orientation_title">Ekran Yönü</string>
+    <string name="settings_orientation_auto_desc">Telefon dikey ve yatay yöne serbestçe döner. Yatay görünüm önerilir.</string>
+    <string name="settings_orientation_landscape_desc">Uygulama her zaman geniş yatay düzende açılır. En rahat izleme deneyimi için önerilir.</string>
+    <string name="settings_orientation_landscape">Yatay (Önerilen)</string>
+    <string name="settings_orientation_auto">Otomatik</string>
+
+    <!-- Oynatıcı Ayarları -->
+    <string name="settings_player_infobar_title">Bilgi Çubuğu Görünümü</string>
+    <string name="settings_player_infobar_subtitle">Yayın veya video açıkken altta görünen çubuk düzenini seçin.</string>
+    <string name="settings_player_infobar_compact_title">Sade</string>
+    <string name="settings_player_infobar_compact_desc">Kanal değiştirirken ekranı kapatmayan kompakt alt şerit.</string>
+    <string name="settings_player_infobar_detailed_title">Detaylı</string>
+    <string name="settings_player_infobar_detailed_desc">Program bilgisi ve yatay kanal kartlarıyla hızlı gezinme paneli.</string>
+    <string name="settings_player_preview_logo">TRT</string>
+    <string name="settings_player_preview_logo_detailed">TRT1</string>
+    <string name="settings_player_preview_channel">TRT 1 HD</string>
+    <string name="settings_player_preview_program">Ana Haber · 19:00</string>
+    <string name="settings_player_preview_detailed_title">TRT 1 HD · Ana Haber</string>
+    <string name="settings_player_preview_sample_1">TRT 1</string>
+    <string name="settings_player_preview_sample_2">ATV</string>
+    <string name="settings_player_preview_sample_3">Show</string>
+    <string name="settings_player_preview_sample_4">Star</string>
+    <string name="settings_player_bg_scan_title">Arka Planda Yedek Kaynak Tara</string>
+    <string name="settings_player_bg_scan_desc">Yayın açıldıktan sonra diğer kaynakları sessizce listeye ekler. Güçlü TV ve telefonlar için önerilir.</string>
+    <string name="settings_player_bg_scan_note">Not: Bu ayar yalnızca yedek kaynak adreslerini toplar. Kalite denetimi izlediğiniz yayını etkilememesi için arka planda çalışmaz; istediğiniz zaman oynatıcıdan Kaynak → Denetle ile yapabilirsiniz.</string>
+
+    <!-- IPTV Yönetimi -->
+    <string name="settings_iptv_tab_playlists">Kayıtlı Listelerim</string>
+    <string name="settings_iptv_tab_add">IPTV Ekle</string>
+    <string name="settings_iptv_empty_title">Henüz eklenmiş bir IPTV listesi bulunmuyor.</string>
+    <string name="settings_iptv_empty_subtitle">Yukarıdaki \'IPTV Ekle\' sekmesinden doğrudan M3U linki veya Xtream bilgilerinizi girebilirsiniz.</string>
+    <string name="settings_iptv_playlist_updated_feedback">%1$s güncellendi</string>
+    <string name="settings_iptv_delete_dialog_title">Listeyi Sil</string>
+    <string name="settings_iptv_delete_dialog_message">\"%1$s\" IPTV listesini silmek istediğinizden emin misiniz?</string>
+    <string name="settings_iptv_playlist_deleted_feedback">%1$s silindi</string>
+    <string name="settings_iptv_demo_summary_phone">M3U · Hazır liste, seçilince yüklenir</string>
+    <string name="settings_iptv_demo_summary_tv">M3U · Hazır ücretsiz liste</string>
+
+    <!-- IPTV Ekleme ve Düzenleme -->
+    <string name="settings_iptv_source_qr_title">Telefondan Ekle (QR)</string>
+    <string name="settings_iptv_source_qr_subtitle">Telefon kamerasıyla QR okutup anında gönderin</string>
+    <string name="settings_iptv_source_m3u_title">M3U Bağlantısı</string>
+    <string name="settings_iptv_source_m3u_subtitle">Doğrudan M3U / M3U8 linkiyle ekleyin</string>
+    <string name="settings_iptv_source_xtream_title">Xtream Codes API</string>
+    <string name="settings_iptv_source_xtream_subtitle">Sunucu, kullanıcı adı ve şifreyle ekleyin</string>
+    <string name="settings_iptv_clipboard_empty">Panoda yapıştırılacak bağlantı bulunamadı</string>
+    <string name="settings_iptv_clipboard_xtream_filled">Xtream bilgileri panodan dolduruldu</string>
+    <string name="settings_iptv_clipboard_m3u_pasted">M3U bağlantısı panodan yapıştırıldı</string>
+    <string name="settings_iptv_clipboard_text_pasted">Metin yapıştırıldı</string>
+    <string name="settings_iptv_default_list_name">IPTV Listem</string>
+    <string name="settings_iptv_default_xtream_name">Xtream IPTV</string>
+    <string name="settings_iptv_field_list_name">Liste Adı</string>
+    <string name="settings_iptv_field_list_name_optional">Liste Adı (İsteğe bağlı)</string>
+    <string name="settings_iptv_field_list_name_placeholder">Örn: Ev IPTV</string>
+    <string name="settings_iptv_field_m3u_url">M3U Bağlantı Adresi (URL)</string>
+    <string name="settings_iptv_detected_xtream_hint">Xtream bilgileri algılandı (%1$s). Film/Dizi için Xtream olarak ekleyebilirsiniz.</string>
+    <string name="settings_iptv_transfer_to_xtream">Xtream\'e Aktar</string>
+    <string name="settings_iptv_add_m3u_button">M3U Listesini Ekle</string>
+    <string name="settings_iptv_list_added_feedback">%1$s listesi eklendi!</string>
+    <string name="settings_iptv_field_provider_name_optional">Sağlayıcı Adı (İsteğe bağlı)</string>
+    <string name="settings_iptv_field_provider_name_placeholder">Örn: Xtream Premium</string>
+    <string name="settings_iptv_field_server_url">Sunucu Adresi (URL)</string>
+    <string name="settings_iptv_field_server_url_port">Sunucu Adresi (URL &amp; Port)</string>
+    <string name="settings_iptv_field_username">Kullanıcı Adı</string>
+    <string name="settings_iptv_field_username_placeholder">Kullanıcı adınızı girin</string>
+    <string name="settings_iptv_field_password">Şifre</string>
+    <string name="settings_iptv_field_password_placeholder">Şifrenizi girin</string>
+    <string name="settings_iptv_field_epg_url_optional">EPG Adresi (İsteğe bağlı)</string>
+    <string name="settings_iptv_placeholder_server_url">http://sunucu.com:8080</string>
+    <string name="settings_iptv_placeholder_m3u_url">http://sunucu.com/playlist.m3u</string>
+    <string name="settings_iptv_placeholder_epg_url">http://sunucu.com/epg.xml</string>
+    <string name="settings_iptv_add_xtream_button">Xtream Hesabını Ekle</string>
+    <string name="settings_iptv_xtream_connected_feedback">%1$s hesabı bağlandı!</string>
+    <string name="settings_iptv_edit_title">Listeyi Düzenle</string>
+    <string name="settings_iptv_edit_plugin_hint">Eklenti kaynağı adresini kendisi yönetir; burada yalnızca görünen adını değiştirebilirsiniz.</string>
+
+    <!-- IPTV Yetişkin PIN -->
+    <string name="settings_iptv_adult_unlocked">Yetişkin: Açık</string>
+    <string name="settings_iptv_adult_locked">Yetişkin: Kapalı</string>
+    <string name="settings_iptv_adult_change_pin">PIN değiştir</string>
+    <string name="settings_iptv_adult_pin_setup_title">Yetişkin içerikleri için PIN belirle</string>
+    <string name="settings_iptv_adult_pin_unlock_title">Yetişkin içeriklerini aç</string>
+    <string name="settings_iptv_adult_pin_verify_title">Mevcut PIN\'i doğrula</string>
+    <string name="settings_iptv_adult_pin_change_title">Yeni PIN belirle</string>
+    <string name="settings_iptv_adult_pin_subtitle">Yalnızca IPTV listelerindeki yetişkin kategorilerini yönetir.</string>
+    <string name="settings_iptv_adult_pin_label">4 haneli PIN</string>
+    <string name="settings_iptv_adult_pin_confirm_label">PIN tekrar</string>
+    <string name="settings_iptv_adult_pin_checking">Kontrol…</string>
+    <string name="settings_iptv_adult_pin_create_unlock">Oluştur ve aç</string>
+    <string name="settings_iptv_adult_pin_unlock_action">Aç</string>
+
+    <!-- QR Aktarımı -->
+    <string name="settings_qr_preparing">QR hazırlanıyor…</string>
+    <string name="settings_qr_server_start_failed">Yerel ağ sunucusu başlatılamadı.</string>
+    <string name="settings_iptv_qr_added_feedback">%1$s telefondan eklendi!</string>
+    <string name="settings_iptv_qr_image_cd">Telefondan IPTV eklemek için QR kod</string>
+    <string name="settings_iptv_qr_title">Telefondan Kolayca Ekle</string>
+    <string name="settings_iptv_qr_instructions">1. Telefonunuzu TV ile aynı Wi-Fi ağına bağlayın.\n2. Kamera ile soldaki QR kodu okutun.\n3. M3U veya Xtream bilgisini yapıştırıp TV\'ye Gönder\'e basın.</string>
+    <string name="settings_iptv_qr_received_loading">✓ %1$s alındı, yükleniyor…</string>
+    <string name="settings_iptv_qr_waiting">Telefon bağlantısı bekleniyor… (Bilgiler ev ağınızdan dışarı çıkmaz)</string>
+    <string name="settings_iptv_qr_refresh_button">Yeni Kod Üret</string>
+
+    <!-- Eklenti Sekmeleri, Filtreler ve Rozetler -->
+    <string name="settings_plugin_tab_installed_label">Yüklü</string>
+    <string name="settings_plugin_tab_installed_title">Yüklü Eklentiler</string>
+    <string name="settings_plugin_tab_catalog_label">Katalog</string>
+    <string name="settings_plugin_tab_catalog_title">Eklenti Kataloğu</string>
+    <string name="settings_plugin_tab_repos_label">Depolar</string>
+    <string name="settings_plugin_tab_repos_title">Depolar</string>
+    <string name="settings_plugin_tab_updates_label">Güncellemeler</string>
+    <string name="settings_plugin_tab_updates_title">Eklenti Güncellemeleri</string>
+    <string name="settings_plugin_filter_movies">Filmler</string>
+    <string name="settings_plugin_filter_movies_short">Film</string>
+    <string name="settings_plugin_filter_series">Diziler</string>
+    <string name="settings_plugin_filter_series_short">Dizi</string>
+    <string name="settings_plugin_filter_anime">Anime</string>
+    <string name="settings_plugin_filter_asian_drama">Asya Dizileri</string>
+    <string name="settings_plugin_filter_cartoon">Çizgi Film</string>
+    <string name="settings_plugin_filter_documentary">Belgesel</string>
+    <string name="settings_plugin_filter_live">Canlı TV</string>
+    <string name="settings_plugin_filter_adult">Yetişkin</string>
+    <string name="settings_plugin_badge_movie">Film</string>
+    <string name="settings_plugin_badge_series">Dizi</string>
+    <string name="settings_plugin_badge_asian_drama">Asya Dizisi</string>
+    <string name="settings_plugin_badge_anime">Anime</string>
+    <string name="settings_plugin_badge_cartoon">Çizgi Film</string>
+    <string name="settings_plugin_badge_documentary">Belgesel</string>
+    <string name="settings_plugin_badge_live">Canlı</string>
+    <string name="settings_plugin_badge_adult">Yetişkin</string>
+    <string name="settings_plugin_badge_movie_series">Film / Dizi</string>
+    <string name="settings_plugin_badge_other">Diğer</string>
+    <string name="settings_plugin_filter">Filtrele</string>
+    <string name="settings_plugin_filter_active">Filtrele (1)</string>
+    <string name="settings_plugin_filter_content_type">İçerik türü</string>
+    <string name="settings_plugin_repo_filter_label">Depo: %1$s</string>
+
+    <!-- Eklenti Kataloğu, Yüklü Eklentiler ve Toplu Seçim -->
+    <string name="settings_plugin_status_installed">Yüklü</string>
+    <string name="settings_plugin_status_disabled">Kapalı</string>
+    <string name="settings_plugin_status_builtin">Yerleşik</string>
+    <string name="settings_plugin_status_not_in_repo">Depoda yok</string>
+    <string name="settings_plugin_status_removed_from_repo">Depodan Kaldırıldı</string>
+    <string name="settings_plugin_version_label">Sürüm: %1$d</string>
+    <string name="settings_plugin_version_updated_package">v%1$d → Güncel paket</string>
+    <string name="settings_plugin_installed_version">Kurulu: v%1$d</string>
+    <string name="settings_plugin_installed_new_package">Kurulu: v%1$d → Yeni paket</string>
+    <string name="settings_plugin_installed_new_version">Kurulu: v%1$d → Yeni: v%2$d</string>
+    <string name="settings_plugin_scanning">Eklentiler taranıyor…</string>
+    <string name="settings_plugin_catalog_empty">Depoda kurulabilecek eklenti bulunamadı.\nDepolar sekmesinden bir depo ekleyebilirsiniz.</string>
+    <string name="settings_plugin_search_empty">\"%1$s\" aramasında eklenti bulunamadı.</string>
+    <string name="settings_plugin_catalog_filter_empty">Seçilen filtrede eklenti bulunamadı.\nFiltreleri değiştirerek tekrar deneyin.</string>
+    <string name="settings_plugin_installed_empty">Henüz kurulu film/dizi sitesi yok.\nKatalog bölümünden hazır siteleri kurabilirsiniz.</string>
+    <string name="settings_plugin_installed_filter_empty">Seçilen filtrede kurulu eklenti bulunamadı.\nFiltreleri değiştirerek tekrar deneyin.</string>
+    <string name="settings_plugin_orphaned_item_desc">Bu site artık depoda yer almıyor (güncelleme almayacak). Çalıştığı sürece izleyebilir veya kaldırabilirsiniz.</string>
+    <string name="settings_plugin_default_provider_desc">%1$s film ve dizi akış sağlayıcısı.</string>
+    <string name="settings_plugin_downloading_feedback">%1$s indiriliyor...</string>
+    <string name="settings_plugin_installed_feedback">%1$s başarıyla kuruldu!</string>
+    <string name="settings_plugin_install_failed_feedback">%1$s kurulamadı: %2$s</string>
+    <string name="settings_plugin_activated_feedback">%1$s aktif edildi</string>
+    <string name="settings_plugin_uninstall_dialog_title">Eklentiyi Kaldır</string>
+    <string name="settings_plugin_uninstall_dialog_message">\"%1$s\" eklentisini cihazdan silmek istediğinizden emin misiniz?</string>
+    <string name="settings_plugin_uninstalled_feedback">%1$s kaldırıldı</string>
+    <string name="settings_plugin_bulk_uninstall_dialog_title">Eklentileri Kaldır</string>
+    <string name="settings_plugin_bulk_install_selected">Seçilenleri Kur</string>
+    <string name="settings_plugin_bulk_remove_selected">Seçilenleri Kaldır</string>
+    <string name="settings_plugin_bulk_installing_progress">Kuruluyor (%1$d/%2$d): %3$s</string>
+    <string name="settings_plugin_bulk_clear_selection">Seçimi Temizle</string>
+    <string name="settings_plugin_bulk_select_all">Tümünü Seç</string>
+    <string name="settings_plugin_bulk_select_visible">Görünenleri Seç</string>
+    <string name="settings_plugin_bulk_selected_count">%1$d seçili</string>
+    <string name="settings_plugin_bulk_select_prompt">Eklenti seçin</string>
+    <string name="settings_plugin_batch_stopped">Toplu kurulum durduruldu</string>
+    <string name="settings_plugin_batch_none_selected">Kurulacak eklenti seçilmedi</string>
+
+    <!-- Eklenti Depoları ve QR -->
+    <string name="settings_plugin_repos_empty">Kayıtlı depo yok.</string>
+    <string name="settings_plugin_repo_status_failed">Bağlanılamadı</string>
+    <string name="settings_plugin_repo_status_scanning">Taranıyor…</string>
+    <string name="settings_plugin_repo_status_unchecked">Kontrol edilemedi</string>
+    <string name="settings_plugin_repos_restore_defaults">Varsayılanları Geri Getir</string>
+    <string name="settings_plugin_repos_restored_feedback">Varsayılan depolar geri getirildi</string>
+    <string name="settings_plugin_repo_delete_title">Depoyu Sil</string>
+    <string name="settings_plugin_repo_delete_message">\"%1$s\" deposunu silmek istiyor musunuz?\nKurulu eklentiler silinmez, yalnızca depo listeden kaldırılır.</string>
+    <string name="settings_plugin_repo_deleted_feedback">%1$s silindi</string>
+    <string name="settings_plugin_repo_add_title">Depo Ekle</string>
+    <string name="settings_plugin_repo_add_manual_hint">Veya kumandayla yazın</string>
+    <string name="settings_plugin_repo_address_label">Depo adresi veya !kod</string>
+    <string name="settings_plugin_repo_save_button">Depoyu Kaydet</string>
+    <string name="settings_plugin_repo_url_empty">Depo adresi boş.</string>
+    <string name="settings_plugin_repo_scanning_busy">Depo şu an taranıyor, lütfen bekleyin.</string>
+    <string name="settings_plugin_repo_open_failed">Depo açılamadı: %1$s</string>
+    <string name="settings_plugin_repo_saved_short">Depo kaydedildi!</string>
+    <string name="settings_plugin_repo_save_failed">Depo kaydedilemedi.</string>
+    <string name="settings_plugin_repo_scan_timeout">Depo taraması zaman aşımına uğradı, tekrar deneyin.</string>
+    <string name="settings_plugin_repo_qr_received_scanning">Telefondan alındı, depo taranıyor…</string>
+    <string name="settings_plugin_repo_qr_image_cd">Telefondan eklenti deposu eklemek için QR kod</string>
+    <string name="settings_plugin_repo_qr_hint">Aynı Wi-Fi’daki telefon kamerasıyla okutup depo adresini gönderin.</string>
+    <string name="settings_plugin_repo_qr_refresh_button">Yeni Kod</string>
+
+    <!-- Eklenti Güncellemeleri -->
+    <string name="settings_plugin_updates_auto">Otomatik güncelleme</string>
+    <string name="settings_plugin_auto_update_save_failed">Otomatik güncelleme ayarı kaydedilemedi</string>
+    <string name="settings_plugin_updates_list_header">Güncellenecek eklentiler (%1$d)</string>
+    <string name="settings_plugin_updates_check">Güncellemeleri kontrol et</string>
+    <string name="settings_plugin_updates_update_all">Tümünü güncelle (%1$d)</string>
+    <string name="settings_plugin_updates_busy">Eklenti işlemi sürüyor…</string>
+    <string name="settings_plugin_update_failed">Güncelleme tamamlanamadı: %1$s</string>
+    <string name="settings_plugin_update_check_failed">Güncelleme kontrolü tamamlanamadı: %1$s</string>
+
+    <!-- Çoğullar -->
+    <plurals name="settings_channel_count">
+        <item quantity="one">%1$d kanal</item>
+        <item quantity="other">%1$d kanal</item>
+    </plurals>
+    <plurals name="settings_plugin_count">
+        <item quantity="one">%1$d eklenti</item>
+        <item quantity="other">%1$d eklenti</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_stopped_partial">
+        <item quantity="one">Durduruldu: %1$d eklenti kuruldu</item>
+        <item quantity="other">Durduruldu: %1$d eklenti kuruldu</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_partial">
+        <item quantity="one">%1$d eklenti kuruldu, %2$d kurulamadı</item>
+        <item quantity="other">%1$d eklenti kuruldu, %2$d kurulamadı</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_installed">
+        <item quantity="one">%1$d eklenti kuruldu</item>
+        <item quantity="other">%1$d eklenti kuruldu</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_failed">
+        <item quantity="one">%1$d eklenti kurulamadı</item>
+        <item quantity="other">%1$d eklenti kurulamadı</item>
+    </plurals>
+    <plurals name="settings_plugin_updated_count">
+        <item quantity="one">%1$d eklenti güncellendi.</item>
+        <item quantity="other">%1$d eklenti güncellendi.</item>
+    </plurals>
+    <plurals name="settings_plugin_updated_with_failures">
+        <item quantity="one">%1$d eklenti güncellendi. %2$d işlem başarısız: %3$s</item>
+        <item quantity="other">%1$d eklenti güncellendi. %2$d işlem başarısız: %3$s</item>
+    </plurals>
+    <plurals name="settings_plugin_updates_found">
+        <item quantity="one">%1$d güncelleme bulundu.</item>
+        <item quantity="other">%1$d güncelleme bulundu.</item>
+    </plurals>
+    <plurals name="settings_plugin_updates_found_with_failures">
+        <item quantity="one">%1$d güncelleme bulundu. %2$d depo kontrol edilemedi: %3$s</item>
+        <item quantity="other">%1$d güncelleme bulundu. %2$d depo kontrol edilemedi: %3$s</item>
+    </plurals>
+    <plurals name="settings_plugin_repo_saved_feedback">
+        <item quantity="one">%1$s kaydedildi! (%2$d eklenti)</item>
+        <item quantity="other">%1$s kaydedildi! (%2$d eklenti)</item>
+    </plurals>
+    <plurals name="settings_plugin_bulk_uninstall_dialog_message">
+        <item quantity="one">%1$d eklentiyi cihazdan silmek istediğinizden emin misiniz?</item>
+        <item quantity="other">%1$d eklentiyi cihazdan silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="settings_plugin_bulk_uninstalled_feedback">
+        <item quantity="one">%1$d eklenti kaldırıldı</item>
+        <item quantity="other">%1$d eklenti kaldırıldı</item>
+    </plurals>
+    <plurals name="settings_plugin_orphaned_banner">
+        <item quantity="one">Bilgi: Yüklü eklentilerinizden %1$d tanesi artık depoda yer almıyor. Mevcut sürümleri izlemeye devam edebilir veya dilediğinizde \'Kaldır\' butonuyla silebilirsiniz.</item>
+        <item quantity="other">Bilgi: Yüklü eklentilerinizden %1$d tanesi artık depoda yer almıyor. Mevcut sürümleri izlemeye devam edebilir veya dilediğinizde \'Kaldır\' butonuyla silebilirsiniz.</item>
+    </plurals>
+</resources>

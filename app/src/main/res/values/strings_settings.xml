@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared Actions, States & Common Labels -->
+    <string name="settings_action_back">Back</string>
+    <string name="settings_action_cancel">Cancel</string>
+    <string name="settings_action_cancel_dialog">Cancel</string>
+    <string name="settings_action_save">Save</string>
+    <string name="settings_action_continue">Continue</string>
+    <string name="settings_action_select">Select</string>
+    <string name="settings_action_refresh">Refresh</string>
+    <string name="settings_action_edit">Edit</string>
+    <string name="settings_action_delete">Delete</string>
+    <string name="settings_action_remove">Remove</string>
+    <string name="settings_action_update">Update</string>
+    <string name="settings_action_activate">Activate</string>
+    <string name="settings_action_settings">Settings</string>
+    <string name="settings_action_install">Install</string>
+    <string name="settings_action_install_short">Install</string>
+    <string name="settings_action_paste">Paste</string>
+    <string name="settings_action_stop">Stop</string>
+    <string name="settings_action_clear">Clear</string>
+    <string name="settings_action_reset">Reset</string>
+    <string name="settings_action_apply">Apply</string>
+    <string name="settings_status_active">Active</string>
+    <string name="settings_status_inactive">Inactive</string>
+    <string name="settings_state_on">On</string>
+    <string name="settings_state_off">Off</string>
+    <string name="settings_state_selected">Selected</string>
+    <string name="settings_filter_all">All</string>
+    <string name="settings_search_placeholder">Search…</string>
+    <string name="settings_source_type_plugin">Plugin</string>
+    <string name="settings_source_actions_cd">%1$s actions</string>
+    <string name="settings_label_with_count">%1$s (%2$d)</string>
+    <string name="settings_hint_ok_options">OK · Options</string>
+    <string name="settings_hint_ok_activate">OK · Activate</string>
+    <string name="settings_error_open_settings">Could not open settings: %1$s</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_section_iptv_title">Live TV</string>
+    <string name="settings_section_iptv_subtitle">Playlists, M3U/Xtream, and live plugins</string>
+    <string name="settings_section_plugins_title">Plugins</string>
+    <string name="settings_section_plugins_subtitle">Plugin repositories and .cs3 packages</string>
+    <string name="settings_section_player_title">Player</string>
+    <string name="settings_section_player_subtitle">Appearance, info bar, and preferences</string>
+    <string name="settings_section_app_title">App</string>
+    <string name="settings_section_app_subtitle">%1$s version and APK updates</string>
+
+    <!-- Screen Orientation -->
+    <string name="settings_orientation_title">Screen Orientation</string>
+    <string name="settings_orientation_auto_desc">Phone rotates freely between portrait and landscape. Landscape is recommended.</string>
+    <string name="settings_orientation_landscape_desc">Always opens in widescreen landscape layout. Recommended for the best viewing experience.</string>
+    <string name="settings_orientation_landscape">Landscape</string>
+    <string name="settings_orientation_auto">Automatic</string>
+
+    <!-- Player Settings -->
+    <string name="settings_player_infobar_title">Info Bar Style</string>
+    <string name="settings_player_infobar_subtitle">Choose the bottom overlay layout shown during playback.</string>
+    <string name="settings_player_infobar_compact_title">Compact</string>
+    <string name="settings_player_infobar_compact_desc">Compact bottom bar that stays out of the way when switching channels.</string>
+    <string name="settings_player_infobar_detailed_title">Detailed</string>
+    <string name="settings_player_infobar_detailed_desc">Quick-browse panel with program info and horizontal channel cards.</string>
+    <string name="settings_player_preview_logo">CH1</string>
+    <string name="settings_player_preview_logo_detailed">CH1</string>
+    <string name="settings_player_preview_channel">Channel 1 HD</string>
+    <string name="settings_player_preview_program">Evening News · 19:00</string>
+    <string name="settings_player_preview_detailed_title">Channel 1 HD · Evening News</string>
+    <string name="settings_player_preview_sample_1">CH 1</string>
+    <string name="settings_player_preview_sample_2">News</string>
+    <string name="settings_player_preview_sample_3">Movies</string>
+    <string name="settings_player_preview_sample_4">Sports</string>
+    <string name="settings_player_bg_scan_title">Scan Backup Sources in Background</string>
+    <string name="settings_player_bg_scan_desc">Silently adds alternative sources after playback starts. Recommended for fast TVs and phones.</string>
+    <string name="settings_player_bg_scan_note">Note: This only collects backup stream URLs. Quality checks do not run in the background so playback stays smooth; you can run Source → Check anytime from the player.</string>
+
+    <!-- IPTV Management -->
+    <string name="settings_iptv_tab_playlists">Saved Lists</string>
+    <string name="settings_iptv_tab_add">Add IPTV</string>
+    <string name="settings_iptv_empty_title">No IPTV playlists added yet.</string>
+    <string name="settings_iptv_empty_subtitle">Use the \'Add IPTV\' tab above to enter an M3U link or Xtream credentials.</string>
+    <string name="settings_iptv_playlist_updated_feedback">%1$s updated</string>
+    <string name="settings_iptv_delete_dialog_title">Delete Playlist</string>
+    <string name="settings_iptv_delete_dialog_message">Are you sure you want to delete the \"%1$s\" IPTV playlist?</string>
+    <string name="settings_iptv_playlist_deleted_feedback">%1$s deleted</string>
+    <string name="settings_iptv_demo_summary_phone">M3U · Built-in list, loads when selected</string>
+    <string name="settings_iptv_demo_summary_tv">M3U · Built-in free list</string>
+
+    <!-- IPTV Add & Edit -->
+    <string name="settings_iptv_source_qr_title">Add from Phone (QR)</string>
+    <string name="settings_iptv_source_qr_subtitle">Scan the QR code with your phone camera to send instantly</string>
+    <string name="settings_iptv_source_m3u_title">M3U Link</string>
+    <string name="settings_iptv_source_m3u_subtitle">Add directly with an M3U / M3U8 link</string>
+    <string name="settings_iptv_source_xtream_title">Xtream Codes API</string>
+    <string name="settings_iptv_source_xtream_subtitle">Add using server, username, and password</string>
+    <string name="settings_iptv_clipboard_empty">No link found in clipboard</string>
+    <string name="settings_iptv_clipboard_xtream_filled">Xtream details filled from clipboard</string>
+    <string name="settings_iptv_clipboard_m3u_pasted">M3U link pasted from clipboard</string>
+    <string name="settings_iptv_clipboard_text_pasted">Text pasted</string>
+    <string name="settings_iptv_default_list_name">My IPTV List</string>
+    <string name="settings_iptv_default_xtream_name">Xtream IPTV</string>
+    <string name="settings_iptv_field_list_name">List Name</string>
+    <string name="settings_iptv_field_list_name_optional">List Name (Optional)</string>
+    <string name="settings_iptv_field_list_name_placeholder">e.g. Home IPTV</string>
+    <string name="settings_iptv_field_m3u_url">M3U Playlist URL</string>
+    <string name="settings_iptv_detected_xtream_hint">Xtream credentials detected (%1$s). Add as Xtream for movies and series.</string>
+    <string name="settings_iptv_transfer_to_xtream">Switch to Xtream</string>
+    <string name="settings_iptv_add_m3u_button">Add M3U List</string>
+    <string name="settings_iptv_list_added_feedback">%1$s list added!</string>
+    <string name="settings_iptv_field_provider_name_optional">Provider Name (Optional)</string>
+    <string name="settings_iptv_field_provider_name_placeholder">e.g. Xtream Premium</string>
+    <string name="settings_iptv_field_server_url">Server Address (URL)</string>
+    <string name="settings_iptv_field_server_url_port">Server Address (URL &amp; Port)</string>
+    <string name="settings_iptv_field_username">Username</string>
+    <string name="settings_iptv_field_username_placeholder">Enter your username</string>
+    <string name="settings_iptv_field_password">Password</string>
+    <string name="settings_iptv_field_password_placeholder">Enter your password</string>
+    <string name="settings_iptv_field_epg_url_optional">EPG URL (Optional)</string>
+    <string name="settings_iptv_placeholder_server_url">http://server.com:8080</string>
+    <string name="settings_iptv_placeholder_m3u_url">http://server.com/playlist.m3u</string>
+    <string name="settings_iptv_placeholder_epg_url">http://server.com/epg.xml</string>
+    <string name="settings_iptv_add_xtream_button">Add Xtream Account</string>
+    <string name="settings_iptv_xtream_connected_feedback">%1$s account connected!</string>
+    <string name="settings_iptv_edit_title">Edit Playlist</string>
+    <string name="settings_iptv_edit_plugin_hint">This plugin manages its own source URL; you can only change its display name here.</string>
+
+    <!-- IPTV Adult PIN -->
+    <string name="settings_iptv_adult_unlocked">Adult: On</string>
+    <string name="settings_iptv_adult_locked">Adult: Off</string>
+    <string name="settings_iptv_adult_change_pin">Change PIN</string>
+    <string name="settings_iptv_adult_pin_setup_title">Set PIN for adult content</string>
+    <string name="settings_iptv_adult_pin_unlock_title">Unlock adult content</string>
+    <string name="settings_iptv_adult_pin_verify_title">Verify current PIN</string>
+    <string name="settings_iptv_adult_pin_change_title">Set new PIN</string>
+    <string name="settings_iptv_adult_pin_subtitle">Only manages adult categories in IPTV playlists.</string>
+    <string name="settings_iptv_adult_pin_label">4-digit PIN</string>
+    <string name="settings_iptv_adult_pin_confirm_label">Confirm PIN</string>
+    <string name="settings_iptv_adult_pin_checking">Checking…</string>
+    <string name="settings_iptv_adult_pin_create_unlock">Create &amp; unlock</string>
+    <string name="settings_iptv_adult_pin_unlock_action">Unlock</string>
+
+    <!-- QR Transfer -->
+    <string name="settings_qr_preparing">Preparing QR…</string>
+    <string name="settings_qr_server_start_failed">Could not start local network server.</string>
+    <string name="settings_iptv_qr_added_feedback">%1$s added from phone!</string>
+    <string name="settings_iptv_qr_image_cd">QR code to add IPTV from phone</string>
+    <string name="settings_iptv_qr_title">Add Easily from Phone</string>
+    <string name="settings_iptv_qr_instructions">1. Connect your phone to the same Wi-Fi network as your TV.\n2. Scan the QR code on the left with your camera.\n3. Paste your M3U or Xtream details and tap Send to TV.</string>
+    <string name="settings_iptv_qr_received_loading">✓ %1$s received, loading…</string>
+    <string name="settings_iptv_qr_waiting">Waiting for phone connection… (Data never leaves your home network)</string>
+    <string name="settings_iptv_qr_refresh_button">Generate New Code</string>
+
+    <!-- Plugins Tabs, Filters & Badges -->
+    <string name="settings_plugin_tab_installed_label">Installed</string>
+    <string name="settings_plugin_tab_installed_title">Installed Plugins</string>
+    <string name="settings_plugin_tab_catalog_label">Catalog</string>
+    <string name="settings_plugin_tab_catalog_title">Plugin Catalog</string>
+    <string name="settings_plugin_tab_repos_label">Repositories</string>
+    <string name="settings_plugin_tab_repos_title">Repositories</string>
+    <string name="settings_plugin_tab_updates_label">Updates</string>
+    <string name="settings_plugin_tab_updates_title">Plugin Updates</string>
+    <string name="settings_plugin_filter_movies">Movies</string>
+    <string name="settings_plugin_filter_movies_short">Movies</string>
+    <string name="settings_plugin_filter_series">Series</string>
+    <string name="settings_plugin_filter_series_short">Series</string>
+    <string name="settings_plugin_filter_anime">Anime</string>
+    <string name="settings_plugin_filter_asian_drama">Asian Drama</string>
+    <string name="settings_plugin_filter_cartoon">Cartoon</string>
+    <string name="settings_plugin_filter_documentary">Documentary</string>
+    <string name="settings_plugin_filter_live">Live TV</string>
+    <string name="settings_plugin_filter_adult">Adult</string>
+    <string name="settings_plugin_badge_movie">Movie</string>
+    <string name="settings_plugin_badge_series">Series</string>
+    <string name="settings_plugin_badge_asian_drama">Asian Drama</string>
+    <string name="settings_plugin_badge_anime">Anime</string>
+    <string name="settings_plugin_badge_cartoon">Cartoon</string>
+    <string name="settings_plugin_badge_documentary">Documentary</string>
+    <string name="settings_plugin_badge_live">Live</string>
+    <string name="settings_plugin_badge_adult">Adult</string>
+    <string name="settings_plugin_badge_movie_series">Movie / Series</string>
+    <string name="settings_plugin_badge_other">Other</string>
+    <string name="settings_plugin_filter">Filter</string>
+    <string name="settings_plugin_filter_active">Filter (1)</string>
+    <string name="settings_plugin_filter_content_type">Content type</string>
+    <string name="settings_plugin_repo_filter_label">Repo: %1$s</string>
+
+    <!-- Plugin Catalog, Installed & Bulk Selection -->
+    <string name="settings_plugin_status_installed">Installed</string>
+    <string name="settings_plugin_status_disabled">Disabled</string>
+    <string name="settings_plugin_status_builtin">Built-in</string>
+    <string name="settings_plugin_status_not_in_repo">Not in repo</string>
+    <string name="settings_plugin_status_removed_from_repo">Removed from Repo</string>
+    <string name="settings_plugin_version_label">Version: %1$d</string>
+    <string name="settings_plugin_version_updated_package">v%1$d → Updated package</string>
+    <string name="settings_plugin_installed_version">Installed: v%1$d</string>
+    <string name="settings_plugin_installed_new_package">Installed: v%1$d → New package</string>
+    <string name="settings_plugin_installed_new_version">Installed: v%1$d → New: v%2$d</string>
+    <string name="settings_plugin_scanning">Scanning plugins…</string>
+    <string name="settings_plugin_catalog_empty">No installable plugins found in repositories.\nYou can add a repository from the Repositories section.</string>
+    <string name="settings_plugin_search_empty">No plugins found for \"%1$s\".</string>
+    <string name="settings_plugin_catalog_filter_empty">No plugins match the selected filter.\nTry changing the filters.</string>
+    <string name="settings_plugin_installed_empty">No movie or series plugins installed yet.\nYou can install plugins from the Catalog section.</string>
+    <string name="settings_plugin_installed_filter_empty">No installed plugins match the selected filter.\nTry changing the filters.</string>
+    <string name="settings_plugin_orphaned_item_desc">This plugin is no longer in any repository (no further updates). You can keep watching while it works or remove it.</string>
+    <string name="settings_plugin_default_provider_desc">%1$s movie and series stream provider.</string>
+    <string name="settings_plugin_downloading_feedback">Downloading %1$s…</string>
+    <string name="settings_plugin_installed_feedback">%1$s installed successfully!</string>
+    <string name="settings_plugin_install_failed_feedback">Could not install %1$s: %2$s</string>
+    <string name="settings_plugin_activated_feedback">%1$s activated</string>
+    <string name="settings_plugin_uninstall_dialog_title">Remove Plugin</string>
+    <string name="settings_plugin_uninstall_dialog_message">Are you sure you want to remove \"%1$s\" from this device?</string>
+    <string name="settings_plugin_uninstalled_feedback">%1$s removed</string>
+    <string name="settings_plugin_bulk_uninstall_dialog_title">Remove Plugins</string>
+    <string name="settings_plugin_bulk_install_selected">Install Selected</string>
+    <string name="settings_plugin_bulk_remove_selected">Remove Selected</string>
+    <string name="settings_plugin_bulk_installing_progress">Installing (%1$d/%2$d): %3$s</string>
+    <string name="settings_plugin_bulk_clear_selection">Clear Selection</string>
+    <string name="settings_plugin_bulk_select_all">Select All</string>
+    <string name="settings_plugin_bulk_select_visible">Select Visible</string>
+    <string name="settings_plugin_bulk_selected_count">%1$d selected</string>
+    <string name="settings_plugin_bulk_select_prompt">Select plugins</string>
+    <string name="settings_plugin_batch_stopped">Batch install stopped</string>
+    <string name="settings_plugin_batch_none_selected">No plugins selected to install</string>
+
+    <!-- Plugin Repositories & QR -->
+    <string name="settings_plugin_repos_empty">No saved repositories.</string>
+    <string name="settings_plugin_repo_status_failed">Connection failed</string>
+    <string name="settings_plugin_repo_status_scanning">Scanning…</string>
+    <string name="settings_plugin_repo_status_unchecked">Could not check</string>
+    <string name="settings_plugin_repos_restore_defaults">Restore Defaults</string>
+    <string name="settings_plugin_repos_restored_feedback">Default repositories restored</string>
+    <string name="settings_plugin_repo_delete_title">Delete Repository</string>
+    <string name="settings_plugin_repo_delete_message">Do you want to delete the \"%1$s\" repository?\nInstalled plugins won\'t be removed; only the repository is removed from the list.</string>
+    <string name="settings_plugin_repo_deleted_feedback">%1$s deleted</string>
+    <string name="settings_plugin_repo_add_title">Add Repository</string>
+    <string name="settings_plugin_repo_add_manual_hint">Or enter with your remote</string>
+    <string name="settings_plugin_repo_address_label">Repository URL or !code</string>
+    <string name="settings_plugin_repo_save_button">Save Repository</string>
+    <string name="settings_plugin_repo_url_empty">Repository address is empty.</string>
+    <string name="settings_plugin_repo_scanning_busy">Repository is currently scanning, please wait.</string>
+    <string name="settings_plugin_repo_open_failed">Could not open repository: %1$s</string>
+    <string name="settings_plugin_repo_saved_short">Repository saved!</string>
+    <string name="settings_plugin_repo_save_failed">Could not save repository.</string>
+    <string name="settings_plugin_repo_scan_timeout">Repository scan timed out, please try again.</string>
+    <string name="settings_plugin_repo_qr_received_scanning">Received from phone, scanning repository…</string>
+    <string name="settings_plugin_repo_qr_image_cd">QR code to add plugin repository from phone</string>
+    <string name="settings_plugin_repo_qr_hint">Scan with a phone on the same Wi-Fi to send the repository URL.</string>
+    <string name="settings_plugin_repo_qr_refresh_button">New Code</string>
+
+    <!-- Plugin Updates -->
+    <string name="settings_plugin_updates_auto">Automatic updates</string>
+    <string name="settings_plugin_auto_update_save_failed">Could not save auto-update setting</string>
+    <string name="settings_plugin_updates_list_header">Available updates (%1$d)</string>
+    <string name="settings_plugin_updates_check">Check for updates</string>
+    <string name="settings_plugin_updates_update_all">Update all (%1$d)</string>
+    <string name="settings_plugin_updates_busy">Plugin operation in progress…</string>
+    <string name="settings_plugin_update_failed">Update failed: %1$s</string>
+    <string name="settings_plugin_update_check_failed">Update check failed: %1$s</string>
+
+    <!-- Plurals -->
+    <plurals name="settings_channel_count">
+        <item quantity="one">%1$d channel</item>
+        <item quantity="other">%1$d channels</item>
+    </plurals>
+    <plurals name="settings_plugin_count">
+        <item quantity="one">%1$d plugin</item>
+        <item quantity="other">%1$d plugins</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_stopped_partial">
+        <item quantity="one">Stopped: %1$d plugin installed</item>
+        <item quantity="other">Stopped: %1$d plugins installed</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_partial">
+        <item quantity="one">%1$d plugin installed, %2$d failed</item>
+        <item quantity="other">%1$d plugins installed, %2$d failed</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_installed">
+        <item quantity="one">%1$d plugin installed</item>
+        <item quantity="other">%1$d plugins installed</item>
+    </plurals>
+    <plurals name="settings_plugin_batch_failed">
+        <item quantity="one">%1$d plugin failed to install</item>
+        <item quantity="other">%1$d plugins failed to install</item>
+    </plurals>
+    <plurals name="settings_plugin_updated_count">
+        <item quantity="one">%1$d plugin updated.</item>
+        <item quantity="other">%1$d plugins updated.</item>
+    </plurals>
+    <plurals name="settings_plugin_updated_with_failures">
+        <item quantity="one">%1$d plugin updated. %2$d failed: %3$s</item>
+        <item quantity="other">%1$d plugins updated. %2$d failed: %3$s</item>
+    </plurals>
+    <plurals name="settings_plugin_updates_found">
+        <item quantity="one">%1$d update found.</item>
+        <item quantity="other">%1$d updates found.</item>
+    </plurals>
+    <plurals name="settings_plugin_updates_found_with_failures">
+        <item quantity="one">%1$d update found. Could not check %2$d: %3$s</item>
+        <item quantity="other">%1$d updates found. Could not check %2$d: %3$s</item>
+    </plurals>
+    <plurals name="settings_plugin_repo_saved_feedback">
+        <item quantity="one">%1$s saved! (%2$d plugin)</item>
+        <item quantity="other">%1$s saved! (%2$d plugins)</item>
+    </plurals>
+    <plurals name="settings_plugin_bulk_uninstall_dialog_message">
+        <item quantity="one">Are you sure you want to remove %1$d plugin from this device?</item>
+        <item quantity="other">Are you sure you want to remove %1$d plugins from this device?</item>
+    </plurals>
+    <plurals name="settings_plugin_bulk_uninstalled_feedback">
+        <item quantity="one">%1$d plugin removed</item>
+        <item quantity="other">%1$d plugins removed</item>
+    </plurals>
+    <plurals name="settings_plugin_orphaned_banner">
+        <item quantity="one">Info: %1$d of your installed plugins is no longer in any repository. You can keep using the current version or remove it anytime.</item>
+        <item quantity="other">Info: %1$d of your installed plugins are no longer in any repository. You can keep using the current versions or remove them anytime.</item>
+    </plurals>
+</resources>

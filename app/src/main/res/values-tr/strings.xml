@@ -1,0 +1,42 @@
+<resources>
+    <!-- Dil Ayarları -->
+    <string name="settings_language_title">Uygulama Dili</string>
+    <string name="settings_language_system">Otomatik (Sistem)</string>
+    <string name="settings_language_system_desc">Cihaz dilini otomatik izler. Şu an %1$s kullanılıyor.</string>
+    <string name="settings_language_manual_desc">Uygulama dili %1$s olarak seçildi.</string>
+
+    <!-- Ana Ekran -->
+    <string name="main_press_back_again_to_exit">Çıkmak için tekrar geri tuşuna basın</string>
+    <string name="main_plugins_init_failed">Eklentiler başlatılamadı: %1$s</string>
+    <string name="main_plugins_updated">Güncellendi: %1$s</string>
+    <string name="main_plugins_update_partial_fail">%1$d eklenti/depo güncellenemedi; mevcut sürümler korundu</string>
+    <string name="main_plugins_update_failed">Eklenti güncellemesi başarısız</string>
+    <string name="main_starting_item">%1$s başlatılıyor</string>
+    <string name="main_playing_item">%1$s oynatılıyor</string>
+    <string name="main_setting_up_playlist">%1$s kuruluyor…</string>
+    <string name="main_view_label">Görünüm: </string>
+    <string name="main_view_selected">%1$s seçildi</string>
+
+    <!-- Temel Modeller -->
+    <string name="model_aspect_fit">Orijinal (Fit)</string>
+    <string name="model_aspect_fill">Ekranı Doldur (Fill)</string>
+    <string name="model_aspect_zoom">Yakınlaştır (Zoom)</string>
+    <string name="model_aspect_16_9">16:9 Geniş Ekran</string>
+    <string name="model_aspect_4_3">4:3 Standart</string>
+    <string name="model_infobar_compact">Sade</string>
+    <string name="model_infobar_detailed">Detaylı</string>
+    <string name="model_subtitle_size_small">Küçük</string>
+    <string name="model_subtitle_size_medium">Normal</string>
+    <string name="model_subtitle_size_large">Büyük</string>
+    <string name="model_subtitle_size_extra_large">Çok Büyük</string>
+    <string name="model_subtitle_color_white">Beyaz</string>
+    <string name="model_subtitle_color_yellow">Sarı</string>
+    <string name="model_subtitle_color_cyan">Camgöbeği</string>
+    <string name="model_subtitle_color_green">Yeşil</string>
+    <string name="model_subtitle_bg_shadow">Gölge / Kenarlık</string>
+    <string name="model_subtitle_bg_box">Yarı Saydam Kutu</string>
+    <string name="model_subtitle_bg_transparent">Tam Saydam</string>
+    <string name="model_audio_auto">Varsayılan (Türkçe / Otomatik)</string>
+    <string name="model_subtitle_off">Kapalı</string>
+    <string name="model_video_auto">Otomatik</string>
+</resources>

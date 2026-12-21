@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Yalnızca zararsız arayüz/oynatıcı tercihlerini yedekle;
+         IPTV hesap bilgileri, M3U/Xtream adresleri, veritabanı ve eklenti kayıtları yedeklenmez. -->
+    <include domain="sharedpref" path="emirtv_preferences.xml" />
+</full-backup-content>

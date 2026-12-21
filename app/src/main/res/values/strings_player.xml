@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen -->
+    <string name="splash_preparing_streams">Preparing streams…</string>
+
+    <!-- Playlist Sync HUD -->
+    <string name="sync_hud_cancel">Cancel</string>
+
+    <!-- App Update UI -->
+    <string name="update_ui_check_hint">You can check online for new app versions.</string>
+    <string name="update_ui_check_action">Check for updates</string>
+    <string name="update_ui_new_version">New version: %1$s</string>
+    <string name="update_ui_new_version_with_size">New version: %1$s • %2$s</string>
+    <string name="update_ui_install">Install</string>
+    <string name="update_ui_discard_package">Delete package</string>
+    <string name="update_ui_cancel_download">Cancel download</string>
+    <string name="update_ui_download">Download</string>
+    <string name="update_ui_dialog_title">%1$s %2$s</string>
+    <string name="update_ui_dialog_title_available">%1$s %2$s is ready</string>
+    <string name="update_ui_package_size">Package size: %1$s</string>
+    <string name="update_ui_cancel">Cancel</string>
+    <string name="update_ui_download_update">Download update</string>
+    <string name="update_ui_hide">Hide</string>
+    <string name="update_ui_later">Later</string>
+
+    <!-- Welcome Onboarding Dialog -->
+    <string name="onboarding_welcome_title">Welcome to %1$s</string>
+    <string name="onboarding_welcome_title_alt">Welcome to %1$s</string>
+    <string name="onboarding_welcome_subtitle">Watch live TV, movies, and series smoothly in high quality.</string>
+    <string name="onboarding_default_title">Start Instantly with Free Channels</string>
+    <string name="onboarding_default_subtitle">No account? Load national channels in one click and start watching right away</string>
+    <string name="onboarding_default_badge">QUICK START</string>
+    <string name="onboarding_xtream_title">Sign In with Xtream Codes</string>
+    <string name="onboarding_xtream_subtitle">Connect using your IPTV provider\'s server URL, username, and password</string>
+    <string name="onboarding_xtream_badge">XTREAM CODES</string>
+    <string name="onboarding_m3u_title">M3U Playlist Link</string>
+    <string name="onboarding_m3u_subtitle">Paste the M3U or M3U8 URL provided by your IPTV service</string>
+    <string name="onboarding_m3u_badge">M3U / M3U8</string>
+    <string name="onboarding_qr_title">Send from Phone via QR</string>
+    <string name="onboarding_qr_subtitle">Transfer playlists to your TV over the same Wi-Fi using your phone camera</string>
+    <string name="onboarding_qr_badge">QR / PHONE</string>
+    <string name="onboarding_plugins_title">Repositories &amp; Plugins</string>
+    <string name="onboarding_plugins_subtitle">Access the plugin store and repository settings for movies and series</string>
+    <string name="onboarding_plugins_badge">.CS3 PLUGINS</string>
+
+    <!-- Playlist Wizard Dialog -->
+    <string name="wizard_tab_plugins">Plugins</string>
+    <string name="wizard_tab_m3u">M3U</string>
+    <string name="wizard_tab_xtream">Xtream</string>
+    <string name="wizard_title">Add New Source</string>
+    <string name="wizard_subtitle">Add a site plugin, M3U playlist, or Xtream Codes account</string>
+    <string name="wizard_close">Close</string>
+    <string name="wizard_m3u_default_name">My IPTV List</string>
+    <string name="wizard_m3u_name_label">List Name (Optional)</string>
+    <string name="wizard_name_placeholder_auto">Leave blank for automatic naming</string>
+    <string name="wizard_m3u_url_label">M3U Playlist URL</string>
+    <string name="wizard_m3u_submit">Add M3U Playlist</string>
+    <string name="wizard_xtream_default_name">Xtream IPTV</string>
+    <string name="wizard_xtream_name_label">Provider Name (Optional)</string>
+    <string name="wizard_xtream_server_label">Server URL</string>
+    <string name="wizard_xtream_username_label">Username</string>
+    <string name="wizard_xtream_username_placeholder">Enter your username</string>
+    <string name="wizard_xtream_password_label">Password</string>
+    <string name="wizard_xtream_password_placeholder">Enter your password</string>
+    <string name="wizard_xtream_submit">Verify &amp; Add Xtream Account</string>
+
+    <!-- Plugin & Extension Tab -->
+    <string name="ext_repo_default_name">Repository</string>
+    <string name="ext_connection_error">connection error</string>
+    <string name="ext_repo_load_failed">Failed to load %1$s: %2$s</string>
+    <string name="ext_status_active">Active</string>
+    <string name="ext_action_movies_series">Movies &amp; Series</string>
+    <string name="ext_action_activate">Activate</string>
+    <string name="ext_action_add">+ Add</string>
+    <string name="ext_desc_live_and_vod">%1$s live TV, movie, and series stream resolver.</string>
+    <string name="ext_desc_vod_only">%1$s movies and series catalog.</string>
+    <string name="ext_desc_live_only">%1$s live TV and sports stream resolver.</string>
+    <string name="ext_badge_live_vod">Live / VOD</string>
+    <string name="ext_badge_live">Live</string>
+    <string name="ext_badge_vod">VOD</string>
+    <string name="ext_badge_built_in">Built-in</string>
+    <string name="ext_settings_open_failed">Could not open settings: %1$s</string>
+    <string name="ext_desc_disabled_by_repo">Plugin disabled by repository</string>
+    <string name="ext_desc_stream_resolver">Stream link resolver</string>
+    <string name="ext_badge_disabled">Disabled</string>
+    <string name="ext_badge_resolver">Resolver</string>
+    <string name="ext_status_installed">Installed</string>
+    <string name="ext_auto_update_save_failed">Could not save auto-update setting</string>
+    <string name="ext_repos_section_title">Plugin Repositories</string>
+    <plurals name="ext_repo_count">
+        <item quantity="one">%1$d Repo</item>
+        <item quantity="other">%1$d Repos</item>
+    </plurals>
+    <string name="ext_repo_loading_plugins">Loading plugins from %1$s…</string>
+    <string name="ext_repo_selected_feedback">%1$s selected</string>
+    <string name="ext_repo_deleted_feedback">%1$s removed</string>
+    <string name="ext_add_repo_title">Add New Repository</string>
+    <string name="ext_repo_url_label">Repo URL or !code</string>
+    <string name="ext_scanning_repo">Scanning Repository…</string>
+    <string name="ext_save_and_open_repo">Save &amp; Open Repository</string>
+    <string name="ext_enter_repo_url_period">Enter a repository URL first.</string>
+    <string name="ext_enter_repo_url">Enter a repository URL first</string>
+    <string name="ext_repo_scanning_saving">Scanning and saving repository…</string>
+    <string name="ext_repo_fetching">Fetching repository details…</string>
+    <string name="ext_repo_saved_with_count">%1$s saved! (%2$d plugins)</string>
+    <string name="ext_repo_saved_feedback">%1$s saved</string>
+    <string name="ext_repo_saved_empty">%1$s added, but its plugin list is empty.</string>
+    <string name="ext_list_empty">List is empty</string>
+    <string name="ext_error_prefix">Error: %1$s</string>
+    <string name="ext_repo_open_failed">Could not open repository</string>
+    <string name="ext_repo_open_failed_detail">Could not open repository: %1$s</string>
+    <string name="ext_remote_plugins_header">%1$s Plugins</string>
+    <string name="ext_remote_plugins_header_default">Repository Plugins</string>
+    <string name="ext_version_label">Version: %1$s</string>
+    <string name="ext_action_update">Update</string>
+    <string name="ext_action_download">Download</string>
+    <string name="ext_plugin_downloading">Downloading %1$s…</string>
+    <string name="ext_download_url_missing">Download URL is missing</string>
+    <string name="ext_plugin_install_failed">Could not install %1$s: %2$s</string>
+    <string name="ext_plugin_installed_detail">%1$s installed. Movies and series appear in Movies &amp; Series, and live providers appear in the plugin list.</string>
+    <string name="ext_plugin_installed_feedback">%1$s installed</string>
+    <string name="ext_auto_update_status">Automatic plugin updates: %1$s</string>
+    <string name="ext_state_on">On</string>
+    <string name="ext_state_off">Off</string>
+    <string name="ext_action_settings">Settings</string>
+    <string name="ext_uninstall_cd">Uninstall plugin</string>
+    <string name="ext_repo_selected_badge">Selected</string>
+    <string name="ext_repo_badge">Repo</string>
+    <string name="ext_delete_repo_cd">Remove repository</string>
+    <string name="ext_repo_open_action">Open</string>
+
+    <!-- Quick Navigation & Playlist Picker -->
+    <string name="quick_nav_title">Quick Menu</string>
+    <string name="quick_nav_edge_cue_cd">Left quick menu indicator</string>
+    <string name="quick_nav_live_tv">Live TV</string>
+    <string name="quick_nav_movies_series">Movies &amp; Series</string>
+    <string name="quick_nav_settings">Settings</string>
+    <string name="quick_nav_group_appearance">APPEARANCE</string>
+    <string name="quick_nav_style_compact">Compact</string>
+    <string name="quick_nav_style_detailed">Detailed</string>
+    <string name="quick_nav_select_live_list">Select Live List</string>
+    <string name="quick_nav_select_media_source">Select Movie Source</string>
+    <string name="quick_nav_live_lists_header">Live TV Lists</string>
+    <string name="quick_nav_media_providers_header">Movies &amp; Series Providers</string>
+    <string name="quick_nav_refresh">Refresh</string>
+    <string name="quick_nav_badge_live_plugin">LIVE PLUGIN</string>
+    <string name="quick_nav_badge_plugin">PLUGIN</string>
+
+    <!-- OSD & Info Bars -->
+    <string name="osd_live_badge">LIVE</string>
+    <string name="osd_back">Back</string>
+    <string name="osd_close">Close</string>
+    <string name="osd_seek_bar_cd">Seek bar</string>
+    <string name="osd_menu">Menu</string>
+    <string name="osd_list">List</string>
+    <string name="osd_media">Media</string>
+    <string name="osd_sources">Sources</string>
+    <string name="osd_sources_count">Sources (%1$d)</string>
+    <string name="osd_quality">Quality</string>
+    <string name="osd_subtitles">Subtitles</string>
+    <string name="osd_audio">Audio</string>
+    <string name="osd_episodes">Episodes</string>
+    <string name="osd_pause">Pause</string>
+    <string name="osd_play">Play</string>
+    <string name="osd_badge_series">SERIES</string>
+    <string name="osd_badge_movie">MOVIE</string>
+    <string name="osd_unknown_content">Unknown Content</string>
+    <string name="osd_next_program">Next: %1$s</string>
+    <string name="osd_category_general">General</string>
+    <string name="osd_tools">Tools</string>
+    <string name="osd_hide_tools">Hide tools</string>
+    <string name="osd_live_broadcast">Live TV</string>
+    <string name="osd_minutes_remaining_bullet">• %1$d min left</string>
+    <string name="osd_seek_rewind_delta">-%1$ds</string>
+    <string name="osd_seek_rewind_10s">Back 10s</string>
+    <string name="osd_seek_forward_delta">+%1$ds</string>
+    <string name="osd_seek_forward_10s">Forward 10s</string>
+    <string name="osd_next_episode">Next episode</string>
+    <string name="osd_next_episode_badge">NEXT EPISODE</string>
+    <string name="osd_play_now">Play Now</string>
+    <string name="osd_play_now_countdown">Play Now (%1$ds)</string>
+    <string name="osd_connecting">Connecting…</string>
+    <string name="osd_loading">Loading…</string>
+    <string name="osd_playing_video">Playing Video</string>
+    <string name="osd_kind_movie">Movie</string>
+    <string name="osd_kind_series">Series</string>
+    <string name="osd_kind_video">Video</string>
+    <string name="osd_remaining_hours_minutes">%1$dh %2$dm</string>
+    <string name="osd_remaining_minutes">%1$dm</string>
+    <string name="osd_time_left">%1$s left</string>
+
+    <!-- Media Details Dialogs -->
+    <string name="details_back">Back</string>
+    <string name="details_play">Play</string>
+    <string name="details_duration_minutes">%1$d min</string>
+    <plurals name="details_season_count">
+        <item quantity="one">%1$d Season</item>
+        <item quantity="other">%1$d Seasons</item>
+    </plurals>
+    <plurals name="details_episode_count">
+        <item quantity="one">%1$d Episode</item>
+        <item quantity="other">%1$d Episodes</item>
+    </plurals>
+    <string name="details_kind_series">Series</string>
+    <string name="details_kind_live_tv">Live TV</string>
+    <string name="details_kind_movie">Movie</string>
+    <string name="details_season_numbered">Season %1$d</string>
+    <string name="details_episode_numbered">Episode %1$d</string>
+    <string name="details_now_playing_badge">PLAYING</string>
+    <string name="details_section_cast">CAST</string>
+    <string name="details_section_seasons">SEASONS</string>
+    <string name="details_section_similar">SIMILAR TITLES</string>
+    <string name="details_resume_episode_at">S%1$d · E%2$d Resume (%3$s)</string>
+    <string name="details_start_episode">S%1$d · E%2$d Start Episode</string>
+    <string name="details_start_stream">Start Stream</string>
+    <string name="details_resume_at">Resume (%1$s)</string>
+    <string name="details_play_movie">Play Movie</string>
+    <string name="details_season_episodes_title">Season %1$d Episodes</string>
+    <string name="details_loading_episodes">Loading episodes…</string>
+    <string name="details_no_episodes_in_season">No episodes found for this season.</string>
+    <string name="details_loading_details">Loading details…</string>
+
+    <!-- Player Settings, Sources, Overlays & Tracks -->
+    <string name="player_tab_quality">Quality</string>
+    <string name="player_tab_audio">Audio</string>
+    <string name="player_tab_subtitle">Subtitles</string>
+    <string name="player_tab_speed">Speed</string>
+    <string name="player_tab_sources">Sources</string>
+    <string name="player_quality_auto">Auto</string>
+    <string name="player_quality_waiting">Waiting for stream quality info</string>
+    <string name="player_audio_sync_title">Audio Sync (Delay)</string>
+    <string name="player_sync_zero">0 ms (In sync)</string>
+    <string name="player_sync_reset">Reset</string>
+    <string name="player_subtitle_track_title">Subtitle Track</string>
+    <string name="player_subtitle_size_title">Subtitle Size</string>
+    <string name="player_subtitle_color_title">Subtitle Color</string>
+    <string name="player_subtitle_bg_title">Background Style</string>
+    <string name="player_subtitle_sync_title">Subtitle Sync</string>
+
+    <string name="player_source_status_testing">Testing sources…</string>
+    <string name="player_source_status_scanning">Scanning sources…</string>
+    <string name="player_source_status_scanning_ellipsis">Scanning sources…</string>
+    <string name="player_source_status_finding_tr">Searching other plugins for Turkish sources…</string>
+    <string name="player_source_status_finding_tr_short">Searching other plugins for TR…</string>
+    <string name="player_source_status_deep_scan_live">Searching all live TV plugins…</string>
+    <string name="player_source_status_select_to_continue">Select a source to continue.</string>
+    <string name="player_source_hint_scan_test_pauses">Playback pauses during scan and test.</string>
+    <string name="player_source_hint_scan_pauses">Playback pauses while scanning.</string>
+    <string name="player_source_hint_deep_scan_live">Deep scan searches all live TV plugins.</string>
+    <string name="player_source_hint_find_tr">You can search other plugins for Turkish sources.</string>
+    <string name="player_source_action_scan_all">Scan all</string>
+    <string name="player_source_action_test">Test</string>
+    <string name="player_source_action_find_tr">Find TR</string>
+    <string name="player_source_action_find_tr_full">Find Turkish Sources</string>
+    <string name="player_source_action_deep_scan">Deep Scan</string>
+    <string name="player_source_action_deep_scan_full">Deep Scan (Other Plugins)</string>
+    <string name="player_source_action_stop">Stop</string>
+    <string name="player_source_section_tr_dub">TR Dub (%1$d)</string>
+    <string name="player_source_section_tr_sub_and_other">TR Sub &amp; Others (%1$d)</string>
+    <string name="player_source_testing">Testing…</string>
+    <string name="player_source_sub_ready">%1$s subtitles ready</string>
+    <string name="player_source_sub_available">%1$s subtitles</string>
+    <string name="player_source_audio_langs">%1$s audio</string>
+    <string name="player_source_working">Working</string>
+    <string name="player_source_startup_sec">%1$.1f s</string>
+    <string name="player_source_failed">Warning: Could not open source</string>
+    <string name="player_source_timed_out">Test timed out</string>
+    <string name="player_source_unsupported">Test not supported</string>
+    <string name="player_source_warning">Warning: %1$s</string>
+
+    <string name="player_gesture_brightness">Brightness %1$d%%</string>
+    <string name="player_gesture_muted">Muted</string>
+    <string name="player_gesture_volume">Volume %1$d%%</string>
+
+    <string name="player_loading">Loading…</string>
+    <string name="player_channel_list_read_error">Could not read channel list.</string>
+    <string name="player_channel_read_error">Could not read channel.</string>
+
+    <string name="player_aspect_ratio_hud">Aspect Ratio: %1$s</string>
+    <string name="player_resolving_named">Resolving %1$s…</string>
+    <string name="player_resolving_generic">Resolving stream link…</string>
+    <string name="player_loading_named">Loading %1$s…</string>
+    <string name="player_error_action_sources">Sources</string>
+    <string name="player_error_action_guide">Guide</string>
+    <string name="player_error_action_retry">Retry</string>
+
+    <string name="player_error_stream_ended">Stream ended</string>
+    <string name="player_error_source_unresolvable">Could not resolve stream link</string>
+    <string name="player_error_source_prepare">Source preparation error: %1$s</string>
+    <string name="player_status_refreshing_connection">Refreshing connection…</string>
+    <string name="player_status_reconnecting">Reconnecting…</string>
+    <string name="player_error_source_not_responding">Stream source is not responding</string>
+    <string name="player_error_source_link_unavailable">Could not get stream link</string>
+    <string name="player_error_http_code">Playback failed (HTTP %1$d)</string>
+    <string name="player_error_http_generic">Playback failed (HTTP 404/403)</string>
+    <string name="player_error_network">Internet connection error</string>
+    <string name="player_error_format_unrecognized">Could not decode format</string>
+    <string name="player_error_source_disconnected">Stream source disconnected</string>
+    <string name="player_error_playback_failed">Playback failed</string>
+
+    <string name="player_lang_tr">Turkish</string>
+    <string name="player_lang_en">English</string>
+    <string name="player_lang_de">German</string>
+    <string name="player_lang_fr">French</string>
+    <string name="player_lang_es">Spanish</string>
+    <string name="player_lang_ja">Japanese</string>
+    <string name="player_lang_ko">Korean</string>
+    <string name="player_lang_ru">Russian</string>
+    <string name="player_lang_ar">Arabic</string>
+    <string name="player_audio_track_numbered">Audio %1$d</string>
+    <string name="player_subtitle_forced_lang">%1$s (Forced)</string>
+    <string name="player_subtitle_forced">Forced Subtitle</string>
+    <string name="player_subtitle_other">Other Subtitle</string>
+    <string name="player_subtitle_other_numbered">Other Subtitle %1$d</string>
+</resources>

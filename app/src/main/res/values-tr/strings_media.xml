@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Yerleşik Kategoriler -->
+    <string name="category_all">Tümü</string>
+    <string name="category_all_channels">Tüm Kanallar</string>
+    <string name="category_favorites">Favoriler</string>
+    <string name="category_general">Genel</string>
+    <string name="category_movies">Filmler</string>
+    <string name="category_series">Diziler</string>
+
+    <!-- Ana Ekran -->
+    <string name="home_live_tv">Canlı TV</string>
+    <string name="home_media_section">Film &amp; Dizi</string>
+    <string name="home_categories_header">KATEGORİLER</string>
+    <string name="home_action_settings">Ayarlar</string>
+    <string name="home_osd_style_detailed">Detaylı</string>
+    <string name="home_osd_style_compact">Sade</string>
+    <string name="home_action_collapse">Daralt</string>
+    <string name="home_action_expand">Genişlet</string>
+    <plurals name="home_channel_count">
+        <item quantity="one">%1$d Kanal</item>
+        <item quantity="other">%1$d Kanal</item>
+    </plurals>
+
+    <!-- Medya Kataloğu ve Ana Sayfa -->
+    <string name="media_nav_search">Ara</string>
+    <string name="media_nav_home">Ana Sayfa</string>
+    <string name="media_iptv_playlist">IPTV Listesi</string>
+    <string name="media_source_movies_row_title">%1$s Filmleri</string>
+    <string name="media_iptv_movies_row_title">IPTV Filmleri</string>
+    <string name="media_source_series_row_title">%1$s Dizileri</string>
+    <string name="media_iptv_series_row_title">IPTV Dizileri</string>
+    <string name="media_badge_dubbed">Dublaj</string>
+    <string name="media_badge_subbed">Altyazı</string>
+    <string name="media_kind_movie">Film</string>
+    <string name="media_kind_series">Dizi</string>
+    <string name="media_loading">Yükleniyor…</string>
+    <string name="media_loading_content">İçerikler yükleniyor…</string>
+    <string name="media_loading_plugin_posters">Eklenti afişleri yükleniyor…</string>
+    <string name="media_please_wait">Lütfen bekleyin</string>
+    <string name="media_catalog_load_error">Katalog yüklenemedi: %1$s</string>
+    <string name="media_empty_section">Bu bölümde içerik bulunamadı.</string>
+    <string name="media_add_source">Kaynak Ekle</string>
+    <string name="media_retry">Tekrar dene</string>
+    <string name="media_load_more">Devamını yükle</string>
+    <string name="media_load_more_error">Devamı yüklenemedi. Tekrar deneyebilirsiniz.</string>
+    <string name="media_load_more_error_detail">Devamı yüklenemedi: %1$s</string>
+    <string name="media_see_all">Tümünü gör</string>
+    <string name="media_see_all_cd">Tümünü Gör</string>
+    <string name="media_back_to_top">Başa dön</string>
+    <string name="media_error_load_list">Film/dizi listesi okunamadı.</string>
+    <string name="media_error_load_item">İçerik okunamadı.</string>
+    <plurals name="media_season_count">
+        <item quantity="one">%1$d Sezon</item>
+        <item quantity="other">%1$d Sezon</item>
+    </plurals>
+    <plurals name="media_episode_count">
+        <item quantity="one">%1$d Bölüm</item>
+        <item quantity="other">%1$d Bölüm</item>
+    </plurals>
+
+    <!-- Öne Çıkanlar ve Ortak Eylemler -->
+    <string name="media_featured_badge">ÖNE ÇIKAN</string>
+    <string name="media_duration_minutes">%1$d dk</string>
+    <string name="media_cast_label">Oyuncular: %1$s</string>
+    <string name="media_play">Oynat</string>
+    <string name="media_details">Ayrıntılar</string>
+    <string name="media_episodes">Bölümler</string>
+    <string name="media_previous">Önceki</string>
+    <string name="media_next">Sonraki</string>
+    <string name="media_close">Kapat</string>
+    <string name="media_back">Geri</string>
+    <string name="media_clear">Temizle</string>
+    <string name="media_cancel">Vazgeç</string>
+    <string name="media_restart">Baştan</string>
+    <string name="media_remove">Kaldır</string>
+    <string name="media_delete_all">Tümünü Sil</string>
+
+    <!-- İzlemeye Devam Et -->
+    <string name="media_continue_watching_title">İzlemeye devam et</string>
+    <string name="media_continue_start_episode">Bölüme başla</string>
+    <string name="media_continue_start_episode_button">Bölüme Başla</string>
+    <string name="media_continue_ready_episode">Bölüme başlamaya hazır</string>
+    <string name="media_continue_progress_at">Kaldığı yer: %1$s / %2$s</string>
+    <string name="media_continue_resume">Devam Et</string>
+    <string name="media_continue_remove_cd">Geçmişten kaldır</string>
+    <string name="media_continue_clear_title">Geçmişi Temizle</string>
+    <plurals name="media_continue_clear_count_subtitle">
+        <item quantity="one">%1$d kayıt listeden kaldırılacak</item>
+        <item quantity="other">%1$d kayıt listeden kaldırılacak</item>
+    </plurals>
+    <plurals name="media_continue_clear_confirm_message">
+        <item quantity="one">İzlemeye devam et listesindeki %1$d içeriğin izleme kaydı silinsin mi? Kayıtlı listeleriniz ve içerikleriniz etkilenmez.</item>
+        <item quantity="other">İzlemeye devam et listesindeki %1$d içeriğin izleme kaydı silinsin mi? Kayıtlı listeleriniz ve içerikleriniz etkilenmez.</item>
+    </plurals>
+
+    <!-- Canlı Aktarım -->
+    <string name="media_live_import_button">Canlı TV’ye aktar</string>
+    <string name="media_live_import_title">Canlı aktarım ayarı</string>
+    <string name="media_live_import_description">Seçim bu eklenti ve kategori için saklanır. Otomatikte %%%1$d altında aktarılmaz; katalog değişmez.</string>
+    <string name="media_live_import_mode_all">Canlı TV’ye aktar — tüm kategori</string>
+    <string name="media_live_import_mode_auto">Otomatik — %%%1$d eşleşirse tüm kategori</string>
+    <string name="media_live_import_mode_none">Bu kategoriyi aktarma</string>
+    <string name="media_live_import_busy">Tüm sayfalar alınıyor, kanallar aktarılıyor…</string>
+    <string name="media_live_import_manual_hint">Manuel aktarım, kategorinin bütün sayfalarını ve adını korur.</string>
+
+    <!-- Medya Arama -->
+    <string name="search_placeholder_compact">Film, dizi ara...</string>
+    <string name="search_placeholder">Film, dizi veya içerik adı</string>
+    <string name="search_action_submit">Ara</string>
+    <string name="search_action_clear">Aramayı temizle</string>
+    <string name="search_min_chars_hint">Aramak için en az 2 karakter yazın.</string>
+    <string name="search_filter_all">Tümü</string>
+    <string name="search_filter_movies">Film</string>
+    <string name="search_filter_series">Dizi</string>
+    <string name="search_filter_anime">Anime</string>
+    <string name="search_filter_cartoon">Çizgi film</string>
+    <string name="search_filter_asian_drama">Asya dizisi</string>
+    <string name="search_filter_documentary">Belgesel</string>
+    <string name="search_filter_live">Canlı</string>
+    <string name="search_filter_torrent">Torrent</string>
+    <string name="search_filter_other">Diğer</string>
+    <string name="search_filter_count_format">%1$s (%2$d)</string>
+    <string name="search_widen_all_sources">Tüm kaynaklarda ara</string>
+    <string name="search_loading_sources">Kaynaklar aranıyor…</string>
+    <string name="search_loading_description">Sonuçlar geldikçe burada görünecek.</string>
+    <string name="search_empty_filter_title">Bu içerik türünde sonuç bulunamadı.</string>
+    <string name="search_empty_filter_description">Başka bir içerik türü seçebilirsiniz.</string>
+    <string name="search_empty_source_title">%1$s içinde sonuç bulunamadı.</string>
+    <string name="search_empty_title">Sonuç bulunamadı.</string>
+    <string name="search_empty_retry_or_widen_description">Tekrar deneyebilir veya yüklü tüm kaynaklarda arayabilirsiniz.</string>
+    <string name="search_empty_retry_description">Bağlantıyı kontrol edip aramayı tekrar deneyebilirsiniz.</string>
+    <string name="search_empty_widen_description">İsterseniz yüklü tüm kaynaklarda aramayı deneyin.</string>
+    <string name="search_empty_description">Başka bir arama kelimesi deneyebilirsiniz.</string>
+    <string name="search_scope_title">Nerede aransın?</string>
+    <string name="search_scope_current_subtitle_tv">Mevcut kaynak · Tekrar OK bas</string>
+    <string name="search_scope_current_subtitle_mobile">Mevcut kaynak · Hızlı ara</string>
+    <string name="search_scope_all_title">Tüm kaynaklar</string>
+    <string name="search_scope_all_plugins_and_iptv">Yüklü eklentiler ve IPTV listesi</string>
+    <string name="search_scope_all_plugins_count">Yüklü tüm eklentiler (%1$d)</string>
+    <string name="search_scope_all_sources_subtitle">Tüm arama kaynakları</string>
+    <string name="search_history_suggestions">Önerilenler</string>
+    <string name="search_history_recent">Son aramalar</string>
+    <string name="search_press_search_hint">Aramak için Ara’ya basın.</string>
+    <string name="search_empty_initial_title">Film, dizi veya içerik arayın</string>
+    <string name="search_empty_initial_description">Aramalarınız burada hızlı erişim olarak birikir.</string>
+    <string name="search_remove_history_cd">%1$s aramasını sil</string>
+    <string name="search_tv_hint_type">OK · Yaz</string>
+    <string name="search_tv_hint_search">▶ · Ara</string>
+    <string name="search_tv_hint_menu">Geri · Menü</string>
+    <plurals name="search_providers_failed">
+        <item quantity="one">%1$d kaynak yanıt vermedi</item>
+        <item quantity="other">%1$d kaynak yanıt vermedi</item>
+    </plurals>
+    <plurals name="search_providers_unsupported">
+        <item quantity="one">%1$d kaynak aramayı desteklemiyor</item>
+        <item quantity="other">%1$d kaynak aramayı desteklemiyor</item>
+    </plurals>
+    <plurals name="search_source_count">
+        <item quantity="one">%1$d kaynak</item>
+        <item quantity="other">%1$d kaynak</item>
+    </plurals>
+    <plurals name="search_results_loading">
+        <item quantity="one">%1$d sonuç · arama sürüyor…</item>
+        <item quantity="other">%1$d sonuç · arama sürüyor…</item>
+    </plurals>
+    <plurals name="search_results_summary">
+        <item quantity="one">%1$d sonuç · %2$s</item>
+        <item quantity="other">%1$d sonuç · %2$s</item>
+    </plurals>
+</resources>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Built-in Categories -->
+    <string name="category_all">All</string>
+    <string name="category_all_channels">All Channels</string>
+    <string name="category_favorites">Favorites</string>
+    <string name="category_general">General</string>
+    <string name="category_movies">Movies</string>
+    <string name="category_series">Series</string>
+
+    <!-- Home Screen -->
+    <string name="home_live_tv">Live TV</string>
+    <string name="home_media_section">Movies &amp; Series</string>
+    <string name="home_categories_header">CATEGORIES</string>
+    <string name="home_action_settings">Settings</string>
+    <string name="home_osd_style_detailed">Detailed</string>
+    <string name="home_osd_style_compact">Compact</string>
+    <string name="home_action_collapse">Collapse</string>
+    <string name="home_action_expand">Expand</string>
+    <plurals name="home_channel_count">
+        <item quantity="one">%1$d Channel</item>
+        <item quantity="other">%1$d Channels</item>
+    </plurals>
+
+    <!-- Media Catalog & Home -->
+    <string name="media_nav_search">Search</string>
+    <string name="media_nav_home">Home</string>
+    <string name="media_iptv_playlist">IPTV Playlist</string>
+    <string name="media_source_movies_row_title">%1$s Movies</string>
+    <string name="media_iptv_movies_row_title">IPTV Movies</string>
+    <string name="media_source_series_row_title">%1$s Series</string>
+    <string name="media_iptv_series_row_title">IPTV Series</string>
+    <string name="media_badge_dubbed">Dubbed</string>
+    <string name="media_badge_subbed">Subbed</string>
+    <string name="media_kind_movie">Movie</string>
+    <string name="media_kind_series">Series</string>
+    <string name="media_loading">Loading…</string>
+    <string name="media_loading_content">Loading content…</string>
+    <string name="media_loading_plugin_posters">Loading extension posters…</string>
+    <string name="media_please_wait">Please wait</string>
+    <string name="media_catalog_load_error">Failed to load catalog: %1$s</string>
+    <string name="media_empty_section">No content found in this section.</string>
+    <string name="media_add_source">Add Source</string>
+    <string name="media_retry">Try again</string>
+    <string name="media_load_more">Load more</string>
+    <string name="media_load_more_error">Could not load more. You can try again.</string>
+    <string name="media_load_more_error_detail">Could not load more: %1$s</string>
+    <string name="media_see_all">See all</string>
+    <string name="media_see_all_cd">See All</string>
+    <string name="media_back_to_top">Back to top</string>
+    <string name="media_error_load_list">Could not load movies and series list.</string>
+    <string name="media_error_load_item">Could not load content.</string>
+    <plurals name="media_season_count">
+        <item quantity="one">%1$d Season</item>
+        <item quantity="other">%1$d Seasons</item>
+    </plurals>
+    <plurals name="media_episode_count">
+        <item quantity="one">%1$d Episode</item>
+        <item quantity="other">%1$d Episodes</item>
+    </plurals>
+
+    <!-- Featured Carousel & Common Actions -->
+    <string name="media_featured_badge">FEATURED</string>
+    <string name="media_duration_minutes">%1$d min</string>
+    <string name="media_cast_label">Cast: %1$s</string>
+    <string name="media_play">Play</string>
+    <string name="media_details">Details</string>
+    <string name="media_episodes">Episodes</string>
+    <string name="media_previous">Previous</string>
+    <string name="media_next">Next</string>
+    <string name="media_close">Close</string>
+    <string name="media_back">Back</string>
+    <string name="media_clear">Clear</string>
+    <string name="media_cancel">Cancel</string>
+    <string name="media_restart">Restart</string>
+    <string name="media_remove">Remove</string>
+    <string name="media_delete_all">Delete All</string>
+
+    <!-- Continue Watching -->
+    <string name="media_continue_watching_title">Continue Watching</string>
+    <string name="media_continue_start_episode">Start episode</string>
+    <string name="media_continue_start_episode_button">Start Episode</string>
+    <string name="media_continue_ready_episode">Ready to start episode</string>
+    <string name="media_continue_progress_at">Resume at: %1$s / %2$s</string>
+    <string name="media_continue_resume">Resume</string>
+    <string name="media_continue_remove_cd">Remove from history</string>
+    <string name="media_continue_clear_title">Clear History</string>
+    <plurals name="media_continue_clear_count_subtitle">
+        <item quantity="one">%1$d entry will be removed from the list</item>
+        <item quantity="other">%1$d entries will be removed from the list</item>
+    </plurals>
+    <plurals name="media_continue_clear_confirm_message">
+        <item quantity="one">Delete watch history for %1$d item in Continue Watching? Your saved playlists and content will not be affected.</item>
+        <item quantity="other">Delete watch history for %1$d items in Continue Watching? Your saved playlists and content will not be affected.</item>
+    </plurals>
+
+    <!-- Cloud Live Import -->
+    <string name="media_live_import_button">Import to Live TV</string>
+    <string name="media_live_import_title">Live import settings</string>
+    <string name="media_live_import_description">This choice is saved for this extension and category. In Auto mode, categories below %1$d%% are not imported; the catalog stays unchanged.</string>
+    <string name="media_live_import_mode_all">Import to Live TV — full category</string>
+    <string name="media_live_import_mode_auto">Auto — full category if %1$d%% matches</string>
+    <string name="media_live_import_mode_none">Do not import this category</string>
+    <string name="media_live_import_busy">Fetching all pages, importing channels…</string>
+    <string name="media_live_import_manual_hint">Manual import preserves all pages and the name of the category.</string>
+
+    <!-- Media Search -->
+    <string name="search_placeholder_compact">Search movies, series...</string>
+    <string name="search_placeholder">Movie, series, or title</string>
+    <string name="search_action_submit">Search</string>
+    <string name="search_action_clear">Clear search</string>
+    <string name="search_min_chars_hint">Enter at least 2 characters to search.</string>
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_movies">Movies</string>
+    <string name="search_filter_series">Series</string>
+    <string name="search_filter_anime">Anime</string>
+    <string name="search_filter_cartoon">Cartoons</string>
+    <string name="search_filter_asian_drama">Asian Drama</string>
+    <string name="search_filter_documentary">Documentary</string>
+    <string name="search_filter_live">Live</string>
+    <string name="search_filter_torrent">Torrent</string>
+    <string name="search_filter_other">Other</string>
+    <string name="search_filter_count_format">%1$s (%2$d)</string>
+    <string name="search_widen_all_sources">Search all sources</string>
+    <string name="search_loading_sources">Searching sources…</string>
+    <string name="search_loading_description">Results will appear here as they arrive.</string>
+    <string name="search_empty_filter_title">No results for this content type.</string>
+    <string name="search_empty_filter_description">Try selecting a different content type.</string>
+    <string name="search_empty_source_title">No results found in %1$s.</string>
+    <string name="search_empty_title">No results found.</string>
+    <string name="search_empty_retry_or_widen_description">You can try again or search across all installed sources.</string>
+    <string name="search_empty_retry_description">Check your connection and try searching again.</string>
+    <string name="search_empty_widen_description">You can try searching across all installed sources.</string>
+    <string name="search_empty_description">Try a different search term.</string>
+    <string name="search_scope_title">Where to search?</string>
+    <string name="search_scope_current_subtitle_tv">Current source · Press OK again</string>
+    <string name="search_scope_current_subtitle_mobile">Current source · Quick search</string>
+    <string name="search_scope_all_title">All sources</string>
+    <string name="search_scope_all_plugins_and_iptv">Installed extensions and IPTV playlist</string>
+    <string name="search_scope_all_plugins_count">All installed extensions (%1$d)</string>
+    <string name="search_scope_all_sources_subtitle">All search sources</string>
+    <string name="search_history_suggestions">Suggestions</string>
+    <string name="search_history_recent">Recent searches</string>
+    <string name="search_press_search_hint">Press Search to find results.</string>
+    <string name="search_empty_initial_title">Search movies, series, or content</string>
+    <string name="search_empty_initial_description">Your searches will appear here for quick access.</string>
+    <string name="search_remove_history_cd">Remove search %1$s</string>
+    <string name="search_tv_hint_type">OK · Type</string>
+    <string name="search_tv_hint_search">▶ · Search</string>
+    <string name="search_tv_hint_menu">Back · Menu</string>
+    <plurals name="search_providers_failed">
+        <item quantity="one">%1$d source did not respond</item>
+        <item quantity="other">%1$d sources did not respond</item>
+    </plurals>
+    <plurals name="search_providers_unsupported">
+        <item quantity="one">%1$d source does not support search</item>
+        <item quantity="other">%1$d sources do not support search</item>
+    </plurals>
+    <plurals name="search_source_count">
+        <item quantity="one">%1$d source</item>
+        <item quantity="other">%1$d sources</item>
+    </plurals>
+    <plurals name="search_results_loading">
+        <item quantity="one">%1$d result · searching…</item>
+        <item quantity="other">%1$d results · searching…</item>
+    </plurals>
+    <plurals name="search_results_summary">
+        <item quantity="one">%1$d result · %2$s</item>
+        <item quantity="other">%1$d results · %2$s</item>
+    </plurals>
+</resources>
